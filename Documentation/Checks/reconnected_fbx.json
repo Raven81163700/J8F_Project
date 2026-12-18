@@ -1,0 +1,18 @@
+{
+  "input": "fbx",
+  "mesh_count": 194,
+  "materials": [
+    "J8F_Body",
+    "J8F_Cabin",
+    "J8F_Fairing",
+    "J8F_Flight",
+    "J8F_Gear",
+    "J8F_Glass",
+    "J8F_Hotmetal",
+    "J8F_Tail",
+    "J8F_Trim"
+  ],
+  "packed_images": 27,
+  "node_links_verified": true,
+  "reopened": true
+}

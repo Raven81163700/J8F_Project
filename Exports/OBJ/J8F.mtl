@@ -1,0 +1,118 @@
+# J-8F   |   MTL, sRGB colour, linear tangent normals (+Y)
+
+newmtl J8F_Body
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 48
+illum 2
+d 1.0
+map_Kd ../../Textures/Body/J8F_Body_BaseColor.png
+map_Pr ../../Textures/Body/J8F_Body_Roughness.png
+map_Pm ../../Textures/Body/J8F_Body_Metallic.png
+norm ../../Textures/Body/J8F_Body_Normal.png
+map_Ka ../../Textures/Body/J8F_Body_AO.png
+
+newmtl J8F_Flight
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 48
+illum 2
+d 1.0
+map_Kd ../../Textures/Flight/J8F_Flight_BaseColor.png
+map_Pr ../../Textures/Flight/J8F_Flight_Roughness.png
+map_Pm ../../Textures/Flight/J8F_Flight_Metallic.png
+norm ../../Textures/Flight/J8F_Flight_Normal.png
+map_Ka ../../Textures/Flight/J8F_Flight_AO.png
+
+newmtl J8F_Fairing
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 48
+illum 2
+d 1.0
+map_Kd ../../Textures/Fairing/J8F_Fairing_BaseColor.png
+map_Pr ../../Textures/Fairing/J8F_Fairing_Roughness.png
+map_Pm ../../Textures/Fairing/J8F_Fairing_Metallic.png
+norm ../../Textures/Fairing/J8F_Fairing_Normal.png
+map_Ka ../../Textures/Fairing/J8F_Fairing_AO.png
+
+newmtl J8F_Tail
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 48
+illum 2
+d 1.0
+map_Kd ../../Textures/Tail/J8F_Tail_BaseColor.png
+map_Pr ../../Textures/Tail/J8F_Tail_Roughness.png
+map_Pm ../../Textures/Tail/J8F_Tail_Metallic.png
+norm ../../Textures/Tail/J8F_Tail_Normal.png
+map_Ka ../../Textures/Tail/J8F_Tail_AO.png
+
+newmtl J8F_Hotmetal
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 48
+illum 2
+d 1.0
+map_Kd ../../Textures/Hotmetal/J8F_Hotmetal_BaseColor.png
+map_Pr ../../Textures/Hotmetal/J8F_Hotmetal_Roughness.png
+map_Pm ../../Textures/Hotmetal/J8F_Hotmetal_Metallic.png
+norm ../../Textures/Hotmetal/J8F_Hotmetal_Normal.png
+map_Ka ../../Textures/Hotmetal/J8F_Hotmetal_AO.png
+
+newmtl J8F_Gear
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 48
+illum 2
+d 1.0
+map_Kd ../../Textures/Gear/J8F_Gear_BaseColor.png
+map_Pr ../../Textures/Gear/J8F_Gear_Roughness.png
+map_Pm ../../Textures/Gear/J8F_Gear_Metallic.png
+norm ../../Textures/Gear/J8F_Gear_Normal.png
+map_Ka ../../Textures/Gear/J8F_Gear_AO.png
+
+newmtl J8F_Cabin
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 48
+illum 2
+d 1.0
+map_Kd ../../Textures/Cabin/J8F_Cabin_BaseColor.png
+map_Pr ../../Textures/Cabin/J8F_Cabin_Roughness.png
+map_Pm ../../Textures/Cabin/J8F_Cabin_Metallic.png
+norm ../../Textures/Cabin/J8F_Cabin_Normal.png
+map_Ka ../../Textures/Cabin/J8F_Cabin_AO.png
+
+newmtl J8F_Trim
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 48
+illum 2
+d 1.0
+map_Kd ../../Textures/Trim/J8F_Trim_BaseColor.png
+map_Pr ../../Textures/Trim/J8F_Trim_Roughness.png
+map_Pm ../../Textures/Trim/J8F_Trim_Metallic.png
+norm ../../Textures/Trim/J8F_Trim_Normal.png
+map_Ka ../../Textures/Trim/J8F_Trim_AO.png
+
+newmtl J8F_Glass
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.15 0.15 0.15
+Ns 48
+illum 2
+d 0.21
+map_Kd ../../Textures/Glass/J8F_Glass_BaseColor.png
+map_Pr ../../Textures/Glass/J8F_Glass_Roughness.png
+map_Pm ../../Textures/Glass/J8F_Glass_Metallic.png
+norm ../../Textures/Glass/J8F_Glass_Normal.png
+map_Ka ../../Textures/Glass/J8F_Glass_AO.png

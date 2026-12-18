@@ -1,0 +1,16 @@
+# 本地系统与工具缓存
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+*.blend1
+*.blend2
+
+# 生成产物体积较大，不纳入 Git；保留 README 主图、透明底成图和镜头清单
+/Renders/*
+!/Renders/13_Quarter.png
+!/Renders/index.csv
+!/Renders/Transparent/
+/Renders/Transparent/*
+!/Renders/Transparent/J8F_Quarter_RGBA.png

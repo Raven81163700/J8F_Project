@@ -1,0 +1,16 @@
+{
+  "size": [
+    4200,
+    2184
+  ],
+  "mode": "RGBA",
+  "alpha_bbox": [
+    260,
+    412,
+    3940,
+    1772
+  ],
+  "transparent_pixels": 7810680,
+  "opaque_pixels": 1331225,
+  "partial_alpha_pixels": 30895
+}

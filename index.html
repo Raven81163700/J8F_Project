@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>歼-8F　|　三维模型与制作档案</title>
+<link rel="icon" href="Viewer/mark.svg">
+<link rel="stylesheet" href="Viewer/style.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+<symbol id="prev" viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></symbol>
+<symbol id="big" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="M12 2 22 7v10l-10 5-10-5V7Z M12 22V12L2 7M12 12l10-5"/></symbol>
+<symbol id="imgs" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 17 5-6 4 4 4-5 7 8"/><circle cx="8" cy="8" r="1"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M2 19V5a1 1 0 0 1 1-1h6l2 3h10a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1Z"/></symbol>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M5 8a8 8 0 1 1 0 9M5 3v6h6"/></symbol>
+</svg>
+<header>
+ <div class="brand"><img src="Viewer/mark.svg" alt=""><span>歼-8F</span><span class="subtitle">静态三维模型</span></div>
+ <nav id="pages" aria-label="浏览方式">
+  <button data-tab="gallery" class="on"><svg><use href="#imgs"/></svg>渲染图</button>
+  <button data-tab="model"><svg><use href="#cube"/></svg>三维查看</button>
+  <button data-tab="files"><svg><use href="#folder"/></svg>文件与记录</button>
+ </nav>
+ <a class="external" href="References/Compare.html">实拍对照<svg><use href="#out"/></svg></a>
+</header>
+<main>
+ <section class="workspace pane" id="gallery">
+  <div class="stage" id="photoStage">
+   <div class="canvas" id="picture"><img id="original" src="Renders/13_Quarter.png" alt="左前上方全机渲染" draggable="false"></div>
+   <div class="photoBar"><div class="meta"><div class="overline" id="viewCode">13 / 21</div><div class="label"><h1 id="title">全机斜视</h1><span id="size">4200 × 2184</span></div><p id="description"></p><noscript><a href="Documentation/Review.html">打开静态验收图册 ↗</a></noscript></div>
+    <div class="buttons">
+     <button class="icon" id="prevView" aria-label="上一张" title="上一张（←）"><svg><use href="#prev"/></svg></button><button class="icon" id="nextView" aria-label="下一张" title="下一张（→）"><svg><use href="#next"/></svg></button>
+     <button id="zoom" title="双击图像放大，拖动平移">放大</button>
+     <button class="icon" id="fullPhoto" aria-label="全屏切换" title="切换全屏（F）"><svg><use href="#big"/></svg></button>
+     <a class="open external" id="openView" href="Renders/13_Quarter.png" target="_blank" rel="noopener">原图<svg><use href="#out"/></svg></a>
+    </div>
+   </div>
+  </div>
+  <aside class="rail">
+   <div class="railTop"><div class="railTitle"><h2>视图目录</h2><small id="count"></small></div>
+    <div class="selector" id="filter"><button data-cat="all" class="on">全部</button><button data-cat="studio">全机</button><button data-cat="ortho">正投影</button><button data-cat="close">特写</button></div>
+   </div>
+   <div id="grid"></div>
+  </aside>
+ </section>
+ <section class="workspace pane" id="model" hidden>
+  <div class="stage">
+   <div id="scene" class="canvas"><div id="loading" role="status">正在准备本地模型…</div><button class="icon" id="full3D" title="切换全屏（F）" aria-label="三维全屏"><svg><use href="#big"/></svg></button></div>
+   <div class="photoBar"><div class="meta"><div class="overline" id="modelKicker">GLB　 /　LOD 1</div><h1 id="modelName">全机</h1><p id="modelInfo">按住左键旋转，右键平移，滚轮缩放。双击表面设为旋转中心。</p></div><div class="buttons"><button class="icon" id="resetView" title="重置视角（R）" aria-label="重置视角"><svg><use href="#reset"/></svg></button><button id="modelMinus" title="缩小">−</button><button id="modelPlus" title="放大">＋</button></div></div>
+  </div>
+  <aside class="rail modelTools">
+   <div class="railTitle"><h2>三维查看</h2><small>本地渲染</small></div>
+   <h3>视角</h3><div id="presets" class="presets"></div>
+   <h3>显示方式</h3><div class="selector" id="materials"><button data-mode="pbr" class="on">材质</button><button data-mode="clay">灰模</button><button data-mode="wire">线框</button></div>
+   <div class="slider"><label for="light">亮度</label><input id="light" type="range" min=".4" max="2.1" step=".05" value="1"><output id="lightNumber">1.00</output></div>
+   <label class="toggle"><input type="checkbox" id="white">浅色背景</label>
+   <label class="toggle"><input type="checkbox" id="isolate">单独查看座舱内饰</label>
+   <div class="rule"></div>
+   <p class="toolnote" id="meshInfo">内置轻量版，98,973 个三角面。可选择同目录下的 Exports/J8F.glb 切换至完整版。文件只在本机读取。</p>
+   <label class="buttonFile">打开本地 GLB<input type="file" id="pick" accept=".glb"></label>
+   <button id="embedded">恢复内置模型</button>
+   <p class="toolnote">玻璃反射和光照会随图形设备变化。内饰为美术近似。浏览器需要 WebGL 2。</p>
+  </aside>
+ </section>
+ <section id="files" class="pane files" hidden>
+  <div class="filehero"><div><span class="overline">J-8F　 /　ASSET LIBRARY</span><h1>工程与交付文件</h1><p>闭舱停放，三轮接地，无外挂。以公开资料为依据，局部造型含美术估算。</p></div>
+   <dl><div><dt>机长</dt><dd>21.52 <small>m</small></dd></div><div><dt>翼展</dt><dd>9.34 <small>m</small></dd></div><div><dt>高度</dt><dd>5.41 <small>m</small></dd></div></dl>
+  </div>
+  <div class="fileCols">
+   <div><h2>模型</h2><div class="links" id="assets"></div><p class="hint">直接编辑请选 Blender 工程。跨软件浏览推荐 GLB。OBJ 需保留同级 MTL 和项目内的 Textures 目录。</p></div>
+   <div><h2>报告与图册</h2><div class="links" id="reports"></div></div>
+  </div>
+  <div class="texHead"><h2>材质与 UV</h2><a href="Materials/README.md">阅读通道说明 ↗</a></div>
+  <div id="swatches"></div>
+  <p class="hint">图集中的非颜色数据按线性值读取，法线为 OpenGL +Y。每套 UV 单独使用 0–1 空间。研究照片仅供个人查阅，权利归原作者。</p>
+  <div class="footerLinks"><a href="Viewer/Three_LICENSE.txt">Three.js · MIT</a><a href="Modeling/Scripts/vendor/meshoptimizer_LICENSE.md">meshoptimizer · MIT</a><a href="Documentation/Checksums.sha256">SHA-256 清单</a></div>
+ </section>
+</main>
+<script src="Viewer/data.js"></script>
+<script src="Viewer/gallery.js"></script>
+<script src="Viewer/inspect.js"></script>
+</body></html>

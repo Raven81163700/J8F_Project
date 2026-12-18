@@ -1,0 +1,42 @@
+{
+  "Front": {
+    "pixels_per_metre": 417.55887968796264,
+    "intersection_px": 1259700,
+    "union_px": 1264534,
+    "iou": 0.9961772479031802,
+    "only_full_px": 4750,
+    "only_lod1_px": 84
+  },
+  "Side": {
+    "pixels_per_metre": 181.22676244623275,
+    "intersection_px": 1305659,
+    "union_px": 1306655,
+    "iou": 0.999237748296222,
+    "only_full_px": 808,
+    "only_lod1_px": 188
+  },
+  "Top": {
+    "pixels_per_metre": 181.22676244623275,
+    "intersection_px": 2294266,
+    "union_px": 2295470,
+    "iou": 0.9994754886798782,
+    "only_full_px": 1076,
+    "only_lod1_px": 128
+  },
+  "Front_45": {
+    "pixels_per_metre": 223.52311703606424,
+    "intersection_px": 1866646,
+    "union_px": 1869700,
+    "iou": 0.998366582874258,
+    "only_full_px": 2909,
+    "only_lod1_px": 145
+  },
+  "Rear_45": {
+    "pixels_per_metre": 223.52311703606424,
+    "intersection_px": 1808002,
+    "union_px": 1810412,
+    "iou": 0.9986688112982017,
+    "only_full_px": 2332,
+    "only_lod1_px": 78
+  }
+}

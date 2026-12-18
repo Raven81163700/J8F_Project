@@ -1,0 +1,503 @@
+{
+  "test": "Orthographic single-sample opaque first surface, including glass. Black-blue background. Gold for >2 through 4, red for >4. Ratio of Jacobian singular values.",
+  "full": {
+    "Front": {
+      "width": 2400,
+      "height": 1441,
+      "covered": 428045,
+      "pixelsAbove2": 20009,
+      "pixelsAbove4": 4550,
+      "percentAbove2": 4.6745,
+      "percentAbove4": 1.063,
+      "top": [
+        [
+          "Nose · Graphite",
+          5759
+        ],
+        [
+          "Mainplane.L",
+          4699
+        ],
+        [
+          "Mainplane.R",
+          4699
+        ],
+        [
+          "Fin",
+          1628
+        ],
+        [
+          "Windshield · Foot",
+          672
+        ]
+      ]
+    },
+    "Rear": {
+      "width": 2400,
+      "height": 1441,
+      "covered": 428045,
+      "pixelsAbove2": 13584,
+      "pixelsAbove4": 1208,
+      "percentAbove2": 3.1735,
+      "percentAbove4": 0.2822,
+      "top": [
+        [
+          "Aft bridge",
+          5473
+        ],
+        [
+          "Fin · Lower fairing",
+          1170
+        ],
+        [
+          "Aftbody",
+          930
+        ],
+        [
+          "Canopy · Glazing",
+          488
+        ],
+        [
+          "Centre",
+          449
+        ]
+      ]
+    },
+    "Left": {
+      "width": 2400,
+      "height": 694,
+      "covered": 444376,
+      "pixelsAbove2": 4406,
+      "pixelsAbove4": 1421,
+      "percentAbove2": 0.9915,
+      "percentAbove4": 0.3198,
+      "top": [
+        [
+          "Mainplane.L",
+          1591
+        ],
+        [
+          "Nose · Graphite",
+          738
+        ],
+        [
+          "Stabilator · Collar.L",
+          446
+        ],
+        [
+          "Fin · Lower fairing",
+          234
+        ],
+        [
+          "Tail foot.L",
+          181
+        ]
+      ]
+    },
+    "Right": {
+      "width": 2400,
+      "height": 694,
+      "covered": 444376,
+      "pixelsAbove2": 4381,
+      "pixelsAbove4": 1424,
+      "percentAbove2": 0.9859,
+      "percentAbove4": 0.3204,
+      "top": [
+        [
+          "Mainplane.R",
+          1591
+        ],
+        [
+          "Nose · Graphite",
+          738
+        ],
+        [
+          "Stabilator · Collar.R",
+          446
+        ],
+        [
+          "Fin · Lower fairing",
+          234
+        ],
+        [
+          "Tail foot.R",
+          181
+        ]
+      ]
+    },
+    "Top": {
+      "width": 2400,
+      "height": 1110,
+      "covered": 781681,
+      "pixelsAbove2": 6509,
+      "pixelsAbove4": 1367,
+      "percentAbove2": 0.8327,
+      "percentAbove4": 0.1749,
+      "top": [
+        [
+          "Intake · Cowl.L",
+          812
+        ],
+        [
+          "Intake · Cowl.R",
+          790
+        ],
+        [
+          "Nose · Graphite",
+          768
+        ],
+        [
+          "Fin",
+          525
+        ],
+        [
+          "Shroud 3.L",
+          403
+        ]
+      ]
+    },
+    "Bottom": {
+      "width": 2400,
+      "height": 1110,
+      "covered": 781681,
+      "pixelsAbove2": 24122,
+      "pixelsAbove4": 2163,
+      "percentAbove2": 3.0859,
+      "percentAbove4": 0.2767,
+      "top": [
+        [
+          "Centre",
+          11626
+        ],
+        [
+          "Aftbody",
+          6095
+        ],
+        [
+          "Stabilator · Collar.R",
+          1131
+        ],
+        [
+          "Stabilator · Collar.L",
+          1112
+        ],
+        [
+          "Nose · Graphite",
+          756
+        ]
+      ]
+    },
+    "Port45": {
+      "width": 2400,
+      "height": 1263,
+      "covered": 636720,
+      "pixelsAbove2": 7963,
+      "pixelsAbove4": 2158,
+      "percentAbove2": 1.2506,
+      "percentAbove4": 0.3389,
+      "top": [
+        [
+          "Mainplane.L",
+          2518
+        ],
+        [
+          "Nose · Graphite",
+          1470
+        ],
+        [
+          "Fin",
+          631
+        ],
+        [
+          "Stabilator · Collar.L",
+          372
+        ],
+        [
+          "Intake · Cowl.L",
+          370
+        ]
+      ]
+    },
+    "Aft45": {
+      "width": 2400,
+      "height": 922,
+      "covered": 616685,
+      "pixelsAbove2": 5708,
+      "pixelsAbove4": 1157,
+      "percentAbove2": 0.9256,
+      "percentAbove4": 0.1876,
+      "top": [
+        [
+          "Aft bridge",
+          1015
+        ],
+        [
+          "Mainplane.R",
+          686
+        ],
+        [
+          "Intake · Cowl.R",
+          444
+        ],
+        [
+          "Intake · Cowl.L",
+          421
+        ],
+        [
+          "Stabilator · Collar.R",
+          389
+        ]
+      ]
+    }
+  },
+  "lod1": {
+    "Front": {
+      "width": 2400,
+      "height": 1441,
+      "covered": 426478,
+      "pixelsAbove2": 15432,
+      "pixelsAbove4": 3119,
+      "percentAbove2": 3.6185,
+      "percentAbove4": 0.7313,
+      "top": [
+        [
+          "LOD1_Body",
+          5838
+        ],
+        [
+          "LOD1_Flight",
+          5042
+        ],
+        [
+          "LOD1_Gear",
+          2958
+        ],
+        [
+          "LOD1_Trim",
+          1216
+        ],
+        [
+          "LOD1_Fairing",
+          194
+        ]
+      ]
+    },
+    "Rear": {
+      "width": 2400,
+      "height": 1441,
+      "covered": 426478,
+      "pixelsAbove2": 14162,
+      "pixelsAbove4": 1164,
+      "percentAbove2": 3.3207,
+      "percentAbove4": 0.2729,
+      "top": [
+        [
+          "LOD1_Hotmetal",
+          6305
+        ],
+        [
+          "LOD1_Gear",
+          2857
+        ],
+        [
+          "LOD1_Trim",
+          2355
+        ],
+        [
+          "LOD1_Body",
+          1377
+        ],
+        [
+          "LOD1_Fairing",
+          680
+        ]
+      ]
+    },
+    "Left": {
+      "width": 2400,
+      "height": 694,
+      "covered": 444137,
+      "pixelsAbove2": 4373,
+      "pixelsAbove4": 1262,
+      "percentAbove2": 0.9846,
+      "percentAbove4": 0.2841,
+      "top": [
+        [
+          "LOD1_Trim",
+          1297
+        ],
+        [
+          "LOD1_Flight",
+          879
+        ],
+        [
+          "LOD1_Body",
+          849
+        ],
+        [
+          "LOD1_Gear",
+          693
+        ],
+        [
+          "LOD1_Hotmetal",
+          275
+        ]
+      ]
+    },
+    "Right": {
+      "width": 2400,
+      "height": 694,
+      "covered": 444137,
+      "pixelsAbove2": 4323,
+      "pixelsAbove4": 1269,
+      "percentAbove2": 0.9733,
+      "percentAbove4": 0.2857,
+      "top": [
+        [
+          "LOD1_Trim",
+          1282
+        ],
+        [
+          "LOD1_Flight",
+          865
+        ],
+        [
+          "LOD1_Body",
+          832
+        ],
+        [
+          "LOD1_Gear",
+          709
+        ],
+        [
+          "LOD1_Hotmetal",
+          272
+        ]
+      ]
+    },
+    "Top": {
+      "width": 2400,
+      "height": 1110,
+      "covered": 781363,
+      "pixelsAbove2": 6035,
+      "pixelsAbove4": 1184,
+      "percentAbove2": 0.7724,
+      "percentAbove4": 0.1515,
+      "top": [
+        [
+          "LOD1_Fairing",
+          1903
+        ],
+        [
+          "LOD1_Trim",
+          1611
+        ],
+        [
+          "LOD1_Hotmetal",
+          1261
+        ],
+        [
+          "LOD1_Body",
+          792
+        ],
+        [
+          "LOD1_Flight",
+          283
+        ]
+      ]
+    },
+    "Bottom": {
+      "width": 2400,
+      "height": 1110,
+      "covered": 781417,
+      "pixelsAbove2": 23586,
+      "pixelsAbove4": 2182,
+      "percentAbove2": 3.0184,
+      "percentAbove4": 0.2792,
+      "top": [
+        [
+          "LOD1_Body",
+          18609
+        ],
+        [
+          "LOD1_Trim",
+          2580
+        ],
+        [
+          "LOD1_Gear",
+          1063
+        ],
+        [
+          "LOD1_Fairing",
+          871
+        ],
+        [
+          "LOD1_Flight",
+          281
+        ]
+      ]
+    },
+    "Port45": {
+      "width": 2400,
+      "height": 1263,
+      "covered": 636002,
+      "pixelsAbove2": 7025,
+      "pixelsAbove4": 1717,
+      "percentAbove2": 1.1046,
+      "percentAbove4": 0.27,
+      "top": [
+        [
+          "LOD1_Trim",
+          1656
+        ],
+        [
+          "LOD1_Body",
+          1516
+        ],
+        [
+          "LOD1_Flight",
+          1379
+        ],
+        [
+          "LOD1_Gear",
+          793
+        ],
+        [
+          "LOD1_Fairing",
+          778
+        ]
+      ]
+    },
+    "Aft45": {
+      "width": 2400,
+      "height": 922,
+      "covered": 616125,
+      "pixelsAbove2": 5718,
+      "pixelsAbove4": 1089,
+      "percentAbove2": 0.9281,
+      "percentAbove4": 0.1767,
+      "top": [
+        [
+          "LOD1_Hotmetal",
+          1620
+        ],
+        [
+          "LOD1_Trim",
+          1572
+        ],
+        [
+          "LOD1_Fairing",
+          847
+        ],
+        [
+          "LOD1_Gear",
+          649
+        ],
+        [
+          "LOD1_Flight",
+          403
+        ]
+      ]
+    }
+  }
+}

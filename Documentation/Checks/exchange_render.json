@@ -1,0 +1,127 @@
+{
+  "set": {
+    "blend": {
+      "meshes": 194
+    },
+    "full": {
+      "meshes": 194
+    },
+    "lod1": {
+      "meshes": 9
+    }
+  },
+  "ids": [
+    13,
+    9,
+    10,
+    12
+  ],
+  "scale": 0.4,
+  "samples": 22,
+  "results": {
+    "13_Quarter": {
+      "blend": {
+        "size": [
+          1680,
+          873
+        ],
+        "mean_absolute_delta_RGB8": 0.0,
+        "p99_absolute_delta_RGB8": 0.0
+      },
+      "full": {
+        "size": [
+          1680,
+          873
+        ],
+        "mean_absolute_delta_RGB8": 0.0393,
+        "p99_absolute_delta_RGB8": 1.0
+      },
+      "lod1": {
+        "size": [
+          1680,
+          873
+        ],
+        "mean_absolute_delta_RGB8": 0.2052,
+        "p99_absolute_delta_RGB8": 5.0
+      }
+    },
+    "09_Canopy": {
+      "blend": {
+        "size": [
+          1152,
+          720
+        ],
+        "mean_absolute_delta_RGB8": 0.0,
+        "p99_absolute_delta_RGB8": 0.0
+      },
+      "full": {
+        "size": [
+          1152,
+          720
+        ],
+        "mean_absolute_delta_RGB8": 0.8966,
+        "p99_absolute_delta_RGB8": 12.0
+      },
+      "lod1": {
+        "size": [
+          1152,
+          720
+        ],
+        "mean_absolute_delta_RGB8": 1.4829,
+        "p99_absolute_delta_RGB8": 16.0
+      }
+    },
+    "10_Gear": {
+      "blend": {
+        "size": [
+          1152,
+          720
+        ],
+        "mean_absolute_delta_RGB8": 0.0,
+        "p99_absolute_delta_RGB8": 0.0
+      },
+      "full": {
+        "size": [
+          1152,
+          720
+        ],
+        "mean_absolute_delta_RGB8": 0.0471,
+        "p99_absolute_delta_RGB8": 1.0
+      },
+      "lod1": {
+        "size": [
+          1152,
+          720
+        ],
+        "mean_absolute_delta_RGB8": 0.9422,
+        "p99_absolute_delta_RGB8": 17.0
+      }
+    },
+    "12_Exhaust": {
+      "blend": {
+        "size": [
+          1152,
+          720
+        ],
+        "mean_absolute_delta_RGB8": 0.0,
+        "p99_absolute_delta_RGB8": 0.0
+      },
+      "full": {
+        "size": [
+          1152,
+          720
+        ],
+        "mean_absolute_delta_RGB8": 0.1083,
+        "p99_absolute_delta_RGB8": 2.0
+      },
+      "lod1": {
+        "size": [
+          1152,
+          720
+        ],
+        "mean_absolute_delta_RGB8": 1.3003,
+        "p99_absolute_delta_RGB8": 22.0
+      }
+    }
+  }
+}

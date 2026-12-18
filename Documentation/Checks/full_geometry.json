@@ -1,0 +1,160 @@
+{
+  "file": "J8F.glb",
+  "triangles": 279308,
+  "draw_vertices": 224214,
+  "mesh_count": 194,
+  "bounding_box_m": [
+    21.520000398159027,
+    9.34000015258789,
+    5.409999810159206
+  ],
+  "tyres_N_L_R": [
+    {
+      "min_height_m": 0.0,
+      "touching_vertices": 102
+    },
+    {
+      "min_height_m": 0.0,
+      "touching_vertices": 102
+    },
+    {
+      "min_height_m": 0.0,
+      "touching_vertices": 102
+    }
+  ],
+  "max_abs_normal_length_error": 1.3253128083867693e-07,
+  "max_abs_tangent_length_error": 7.776686083027506e-05,
+  "max_abs_normal_dot_tangent": 0.00014222848343958816,
+  "atlases": {
+    "Fairing": {
+      "triangles": 18286,
+      "uv_range": [
+        0.0023193359375,
+        0.9976806640625
+      ],
+      "area_fraction": 0.7102423069083594,
+      "min_3d_tri_area": 2.411523423617723e-06,
+      "degenerate_3d": 0,
+      "degenerate_uv": 0,
+      "uv_positive_overlaps": 0,
+      "uv_outside": 0,
+      "overlap_examples": []
+    },
+    "Trim": {
+      "triangles": 36014,
+      "uv_range": [
+        0.003173828125,
+        0.996826171875
+      ],
+      "area_fraction": 0.6593037450613028,
+      "min_3d_tri_area": 5.618985602481636e-07,
+      "degenerate_3d": 0,
+      "degenerate_uv": 0,
+      "uv_positive_overlaps": 0,
+      "uv_outside": 0,
+      "overlap_examples": []
+    },
+    "Glass": {
+      "triangles": 9280,
+      "uv_range": [
+        0.0087890625,
+        0.9912109375
+      ],
+      "area_fraction": 0.5200347900390625,
+      "min_3d_tri_area": 6.027512466594363e-06,
+      "degenerate_3d": 0,
+      "degenerate_uv": 0,
+      "uv_positive_overlaps": 0,
+      "uv_outside": 0,
+      "overlap_examples": []
+    },
+    "Cabin": {
+      "triangles": 28420,
+      "uv_range": [
+        0.003173828125,
+        0.996826171875
+      ],
+      "area_fraction": 0.5188309203958101,
+      "min_3d_tri_area": 2.505486875462334e-07,
+      "degenerate_3d": 0,
+      "degenerate_uv": 0,
+      "uv_positive_overlaps": 0,
+      "uv_outside": 0,
+      "overlap_examples": []
+    },
+    "Flight": {
+      "triangles": 19144,
+      "uv_range": [
+        0.0023193359375,
+        0.9976806640625
+      ],
+      "area_fraction": 0.3066315666086705,
+      "min_3d_tri_area": 1.1418339553870283e-06,
+      "degenerate_3d": 0,
+      "degenerate_uv": 0,
+      "uv_positive_overlaps": 0,
+      "uv_outside": 0,
+      "overlap_examples": []
+    },
+    "Tail": {
+      "triangles": 15008,
+      "uv_range": [
+        0.0023193359375,
+        0.9976806640625
+      ],
+      "area_fraction": 0.3881602733973256,
+      "min_3d_tri_area": 2.733583336851543e-06,
+      "degenerate_3d": 0,
+      "degenerate_uv": 0,
+      "uv_positive_overlaps": 0,
+      "uv_outside": 0,
+      "overlap_examples": []
+    },
+    "Hotmetal": {
+      "triangles": 29720,
+      "uv_range": [
+        0.003173828125,
+        0.996826171875
+      ],
+      "area_fraction": 0.6678348214266592,
+      "min_3d_tri_area": 1.8207342165892019e-06,
+      "degenerate_3d": 0,
+      "degenerate_uv": 0,
+      "uv_positive_overlaps": 0,
+      "uv_outside": 0,
+      "overlap_examples": []
+    },
+    "Body": {
+      "triangles": 39176,
+      "uv_range": [
+        0.0023193359375,
+        0.9976806640625
+      ],
+      "area_fraction": 0.8046593545370655,
+      "min_3d_tri_area": 1.6349287726424855e-07,
+      "degenerate_3d": 0,
+      "degenerate_uv": 0,
+      "uv_positive_overlaps": 0,
+      "uv_outside": 0,
+      "overlap_examples": []
+    },
+    "Gear": {
+      "triangles": 84260,
+      "uv_range": [
+        0.003173828125,
+        0.996826171875
+      ],
+      "area_fraction": 0.5031659999206788,
+      "min_3d_tri_area": 8.09172167618371e-07,
+      "degenerate_3d": 0,
+      "degenerate_uv": 0,
+      "uv_positive_overlaps": 0,
+      "uv_outside": 0,
+      "overlap_examples": []
+    }
+  },
+  "degenerate_3d": 0,
+  "degenerate_uv": 0,
+  "uv_positive_overlaps": 0,
+  "uv_outside": 0
+}

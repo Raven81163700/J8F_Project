@@ -1,0 +1,344 @@
+{
+  "tag": "full",
+  "mesh_count": 194,
+  "vertices": 224214,
+  "polygons": 279308,
+  "triangles": 279308,
+  "uv_mesh_count": 194,
+  "uv_min": 0.0023193359375,
+  "uv_max": 0.9976806640625,
+  "bounding_box_m": [
+    21.520000398159027,
+    9.34000015258789,
+    5.409999810159206
+  ],
+  "low": [
+    -10.760000169277191,
+    -4.670000076293945,
+    0.0
+  ],
+  "high": [
+    10.760000228881836,
+    4.670000076293945,
+    5.409999810159206
+  ],
+  "invalid": [],
+  "empty": [],
+  "degenerate": [],
+  "tiny_faces": [],
+  "materials": {
+    "J8F_Fairing": [
+      [
+        "J8F_Fairing_BaseColor",
+        [
+          4096,
+          4096
+        ],
+        true
+      ],
+      [
+        "J8F_Fairing_ORM",
+        [
+          4096,
+          4096
+        ],
+        true
+      ],
+      [
+        "J8F_Fairing_Normal",
+        [
+          4096,
+          4096
+        ],
+        true
+      ],
+      [
+        "J8F_Fairing_ORM",
+        [
+          4096,
+          4096
+        ],
+        true
+      ]
+    ],
+    "J8F_Trim": [
+      [
+        "J8F_Trim_BaseColor",
+        [
+          2048,
+          2048
+        ],
+        true
+      ],
+      [
+        "J8F_Trim_ORM",
+        [
+          2048,
+          2048
+        ],
+        true
+      ],
+      [
+        "J8F_Trim_Normal",
+        [
+          2048,
+          2048
+        ],
+        true
+      ],
+      [
+        "J8F_Trim_ORM",
+        [
+          2048,
+          2048
+        ],
+        true
+      ]
+    ],
+    "J8F_Glass": [
+      [
+        "J8F_Glass_BaseColor",
+        [
+          512,
+          512
+        ],
+        true
+      ],
+      [
+        "J8F_Glass_ORM",
+        [
+          512,
+          512
+        ],
+        true
+      ],
+      [
+        "J8F_Glass_Normal",
+        [
+          512,
+          512
+        ],
+        true
+      ],
+      [
+        "J8F_Glass_ORM",
+        [
+          512,
+          512
+        ],
+        true
+      ]
+    ],
+    "J8F_Cabin": [
+      [
+        "J8F_Cabin_BaseColor",
+        [
+          2048,
+          2048
+        ],
+        true
+      ],
+      [
+        "J8F_Cabin_ORM",
+        [
+          2048,
+          2048
+        ],
+        true
+      ],
+      [
+        "J8F_Cabin_Normal",
+        [
+          2048,
+          2048
+        ],
+        true
+      ],
+      [
+        "J8F_Cabin_ORM",
+        [
+          2048,
+          2048
+        ],
+        true
+      ]
+    ],
+    "J8F_Flight": [
+      [
+        "J8F_Flight_BaseColor",
+        [
+          4096,
+          4096
+        ],
+        true
+      ],
+      [
+        "J8F_Flight_ORM",
+        [
+          4096,
+          4096
+        ],
+        true
+      ],
+      [
+        "J8F_Flight_Normal",
+        [
+          4096,
+          4096
+        ],
+        true
+      ],
+      [
+        "J8F_Flight_ORM",
+        [
+          4096,
+          4096
+        ],
+        true
+      ]
+    ],
+    "J8F_Tail": [
+      [
+        "J8F_Tail_BaseColor",
+        [
+          4096,
+          4096
+        ],
+        true
+      ],
+      [
+        "J8F_Tail_ORM",
+        [
+          4096,
+          4096
+        ],
+        true
+      ],
+      [
+        "J8F_Tail_Normal",
+        [
+          4096,
+          4096
+        ],
+        true
+      ],
+      [
+        "J8F_Tail_ORM",
+        [
+          4096,
+          4096
+        ],
+        true
+      ]
+    ],
+    "J8F_Hotmetal": [
+      [
+        "J8F_Hotmetal_BaseColor",
+        [
+          2048,
+          2048
+        ],
+        true
+      ],
+      [
+        "J8F_Hotmetal_ORM",
+        [
+          2048,
+          2048
+        ],
+        true
+      ],
+      [
+        "J8F_Hotmetal_Normal",
+        [
+          2048,
+          2048
+        ],
+        true
+      ],
+      [
+        "J8F_Hotmetal_ORM",
+        [
+          2048,
+          2048
+        ],
+        true
+      ]
+    ],
+    "J8F_Body": [
+      [
+        "J8F_Body_BaseColor",
+        [
+          4096,
+          4096
+        ],
+        true
+      ],
+      [
+        "J8F_Body_ORM",
+        [
+          4096,
+          4096
+        ],
+        true
+      ],
+      [
+        "J8F_Body_Normal",
+        [
+          4096,
+          4096
+        ],
+        true
+      ],
+      [
+        "J8F_Body_ORM",
+        [
+          4096,
+          4096
+        ],
+        true
+      ]
+    ],
+    "J8F_Gear": [
+      [
+        "J8F_Gear_BaseColor",
+        [
+          2048,
+          2048
+        ],
+        true
+      ],
+      [
+        "J8F_Gear_ORM",
+        [
+          2048,
+          2048
+        ],
+        true
+      ],
+      [
+        "J8F_Gear_Normal",
+        [
+          2048,
+          2048
+        ],
+        true
+      ],
+      [
+        "J8F_Gear_ORM",
+        [
+          2048,
+          2048
+        ],
+        true
+      ]
+    ]
+  },
+  "images": 27,
+  "ground_m": {
+    "Nose": 0.0,
+    "Main.L": 0.0,
+    "Main.R": 0.0
+  },
+  "image_issues": []
+}

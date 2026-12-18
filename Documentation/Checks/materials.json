@@ -1,0 +1,948 @@
+{
+  "external": {
+    "Body": {
+      "size": 4096,
+      "ORM_matches_RGB": true,
+      "normal_max_length_error": 0.009006321430206299,
+      "maps": {
+        "ORM": {
+          "sha256": "6e18b2e1eefae7d85bf837ecd68b29579e4738168a4ade6a0caa8ff93b90a2e3",
+          "mode": "RGB",
+          "range": [
+            0,
+            255
+          ]
+        },
+        "AO": {
+          "sha256": "7f3dbe25f8b569a70613b07dce00e86416fc88522add47e156ebf96a65251f72",
+          "mode": "L",
+          "range": [
+            27,
+            255
+          ]
+        },
+        "Roughness": {
+          "sha256": "4ada5f806e65091ad3b5eec2b8b650b96704002a14f91073a12fa60c300d6179",
+          "mode": "L",
+          "range": [
+            58,
+            232
+          ]
+        },
+        "Metallic": {
+          "sha256": "d993f32b31c135f9c545219a773cfefda4c38cc9fc12ef84b3c2d63177c7a4aa",
+          "mode": "L",
+          "range": [
+            0,
+            219
+          ]
+        },
+        "BaseColor": {
+          "sha256": "4a131f2191d097a51f4e3848d02ac7fd75fd95e74b1d983491211bbff82ae6e3",
+          "mode": "RGB",
+          "range": [
+            0,
+            205
+          ]
+        },
+        "Normal": {
+          "sha256": "233fe29468b966c92e90836017d4bb6a3b146adaa9f113f96011c87586963b1c",
+          "mode": "RGB",
+          "range": [
+            59,
+            255
+          ]
+        }
+      }
+    },
+    "Flight": {
+      "size": 4096,
+      "ORM_matches_RGB": true,
+      "normal_max_length_error": 0.009192585945129395,
+      "maps": {
+        "ORM": {
+          "sha256": "d86f2a519d82f01bd6f649a74b595c732a047ddbc4bc21c202cb1e0174ac48b9",
+          "mode": "RGB",
+          "range": [
+            0,
+            255
+          ]
+        },
+        "AO": {
+          "sha256": "d9ea76db62205bfcdaaa3e1ab439e818e5346fbdefc18f682635eae6489ec335",
+          "mode": "L",
+          "range": [
+            29,
+            255
+          ]
+        },
+        "Roughness": {
+          "sha256": "6d19f75b3900b5b62c778364c0af78f91d08e73ae666fc96186e33bf8f16608c",
+          "mode": "L",
+          "range": [
+            82,
+            226
+          ]
+        },
+        "Metallic": {
+          "sha256": "85b7013ec709a1f72d2992c24a7fc380fd59ee411b0d9d5558b33bc55ce9f713",
+          "mode": "L",
+          "range": [
+            0,
+            87
+          ]
+        },
+        "BaseColor": {
+          "sha256": "6a6a1914983c81ccf624d2ad0a2cd105a0fb94b06999d29360509860ad8e47ad",
+          "mode": "RGB",
+          "range": [
+            0,
+            253
+          ]
+        },
+        "Normal": {
+          "sha256": "f5467a441d26f338ef0a70130f1dc56e3e3614499b6182f6ce0248f38a14bf58",
+          "mode": "RGB",
+          "range": [
+            54,
+            255
+          ]
+        }
+      }
+    },
+    "Fairing": {
+      "size": 4096,
+      "ORM_matches_RGB": true,
+      "normal_max_length_error": 0.008820116519927979,
+      "maps": {
+        "ORM": {
+          "sha256": "b3117770c61a4351a7dfdfb7c961423f040c78b5693c2fffc165c9891409c699",
+          "mode": "RGB",
+          "range": [
+            0,
+            255
+          ]
+        },
+        "AO": {
+          "sha256": "54dd34d79e81c6392674462bf0f061116bd5143d9449eb72a43fd94687ec63be",
+          "mode": "L",
+          "range": [
+            47,
+            255
+          ]
+        },
+        "Roughness": {
+          "sha256": "35fcf13c2da6ac835e47aa050c418752d8d59ff79973e3c1048473cd7b5ecfb0",
+          "mode": "L",
+          "range": [
+            86,
+            250
+          ]
+        },
+        "Metallic": {
+          "sha256": "d9941ea8fa9d154ba0dd8d66f769e8c7941acbb8839c2b3ad78b2640ed413405",
+          "mode": "L",
+          "range": [
+            0,
+            204
+          ]
+        },
+        "BaseColor": {
+          "sha256": "2eb899afcc39bf946cfb01ec1076c47aa9218292b7d9f32fe0faec872468736f",
+          "mode": "RGB",
+          "range": [
+            3,
+            213
+          ]
+        },
+        "Normal": {
+          "sha256": "65200f0740ceaecc364ba2aaee5ab4257e8fc9afdd0e4fd84291e6709abcc30b",
+          "mode": "RGB",
+          "range": [
+            77,
+            255
+          ]
+        }
+      }
+    },
+    "Tail": {
+      "size": 4096,
+      "ORM_matches_RGB": true,
+      "normal_max_length_error": 0.009316742420196533,
+      "maps": {
+        "ORM": {
+          "sha256": "21d567d48fb8b63564aa4db0e6f1e70ad8f3bcfb960995efb0a7fda18c573d19",
+          "mode": "RGB",
+          "range": [
+            0,
+            255
+          ]
+        },
+        "AO": {
+          "sha256": "55207cc3c62160ceb56f3ec0cfa4dd9895e3e86e5ea08e9e29fbb909b84bad33",
+          "mode": "L",
+          "range": [
+            35,
+            255
+          ]
+        },
+        "Roughness": {
+          "sha256": "76170d33b95a4bf4da5fc7b44730e893700ec3946d03ce3c37d4097fbf718c36",
+          "mode": "L",
+          "range": [
+            78,
+            210
+          ]
+        },
+        "Metallic": {
+          "sha256": "1a437ae9c67700ac6715315a4dc8a4c16ff100f5afd4b9c7f9d25b3b3db7772c",
+          "mode": "L",
+          "range": [
+            0,
+            58
+          ]
+        },
+        "BaseColor": {
+          "sha256": "3337669fcb5532cd28fb5eda0b4909a8477eb77a8aba57365096977bf7116580",
+          "mode": "RGB",
+          "range": [
+            0,
+            251
+          ]
+        },
+        "Normal": {
+          "sha256": "6424374b5c94bfe2bda78f3a827ad44d20aa90dbbb1a5c486ec3cc2e40cf2bbf",
+          "mode": "RGB",
+          "range": [
+            64,
+            255
+          ]
+        }
+      }
+    },
+    "Hotmetal": {
+      "size": 2048,
+      "ORM_matches_RGB": true,
+      "normal_max_length_error": 0.008758068084716797,
+      "maps": {
+        "ORM": {
+          "sha256": "079737da4353ee5fa963cf8fa41060c0256d84c89bbe618a692b8ce6a6db197d",
+          "mode": "RGB",
+          "range": [
+            0,
+            255
+          ]
+        },
+        "AO": {
+          "sha256": "6e3d63bc1881667135fc867623b17db9a6bbab88050d4477945dd581b5711076",
+          "mode": "L",
+          "range": [
+            62,
+            255
+          ]
+        },
+        "Roughness": {
+          "sha256": "16af63ac3db5a2ca6423b9b5b98c56d6ce0c2bebae976236cd33c4962c8d98da",
+          "mode": "L",
+          "range": [
+            34,
+            252
+          ]
+        },
+        "Metallic": {
+          "sha256": "fe5b264ed6172f19858ed1c2fb91aa40d30203bc3e2136ad0e66e8357d7cd562",
+          "mode": "L",
+          "range": [
+            0,
+            219
+          ]
+        },
+        "BaseColor": {
+          "sha256": "483c955557dddf9568b85b1b58d3405a46fb0360dd45cb6e717d224ed5593858",
+          "mode": "RGB",
+          "range": [
+            4,
+            199
+          ]
+        },
+        "Normal": {
+          "sha256": "9dcdad463fa857bd9c081cdbc7c1e955a5718eee0ea701574f2734e07e02a9b8",
+          "mode": "RGB",
+          "range": [
+            72,
+            255
+          ]
+        }
+      }
+    },
+    "Gear": {
+      "size": 2048,
+      "ORM_matches_RGB": true,
+      "normal_max_length_error": 0.008696019649505615,
+      "maps": {
+        "ORM": {
+          "sha256": "07d155d97b314e60fa1b444bd5f6bd67aa2fe64ca5874e698bd13497fa142627",
+          "mode": "RGB",
+          "range": [
+            0,
+            255
+          ]
+        },
+        "AO": {
+          "sha256": "af4cff791397380ece15a7fc2d260de1d0a9763f86d6f6b60e54032296c807cd",
+          "mode": "L",
+          "range": [
+            49,
+            255
+          ]
+        },
+        "Roughness": {
+          "sha256": "01ccb3e17fc69686d4e94f074217931aa2589bbcff75ce1f070babddae677882",
+          "mode": "L",
+          "range": [
+            34,
+            238
+          ]
+        },
+        "Metallic": {
+          "sha256": "504d0778b73d30c54744fc1ed5705fb7798af850cb2c7d0c1409a164eb698bf4",
+          "mode": "L",
+          "range": [
+            0,
+            245
+          ]
+        },
+        "BaseColor": {
+          "sha256": "9e74f3251e50088d74e8bb85610e2161293428d4966e29c46581268813223325",
+          "mode": "RGB",
+          "range": [
+            18,
+            210
+          ]
+        },
+        "Normal": {
+          "sha256": "d985e8eb866907e8502be7d9e96ebf35a6590a05714325ad2bcdeb8010068ad6",
+          "mode": "RGB",
+          "range": [
+            83,
+            255
+          ]
+        }
+      }
+    },
+    "Cabin": {
+      "size": 2048,
+      "ORM_matches_RGB": true,
+      "normal_max_length_error": 0.008447825908660889,
+      "maps": {
+        "ORM": {
+          "sha256": "10ac4a1f60dcf0f248b5389ff7aceffcb316eec37a74cf277d45eecfa5a0cb94",
+          "mode": "RGB",
+          "range": [
+            0,
+            255
+          ]
+        },
+        "AO": {
+          "sha256": "cf1229e32be06468a9d3f6c91319fdf77cc4ea5fdddec2290928eabd444adfce",
+          "mode": "L",
+          "range": [
+            69,
+            255
+          ]
+        },
+        "Roughness": {
+          "sha256": "7fb41509f158481968064f2b7f64264aa788ed00d1d3e06b88ccf7c5cf421f73",
+          "mode": "L",
+          "range": [
+            40,
+            242
+          ]
+        },
+        "Metallic": {
+          "sha256": "6ed32fabab0dd28dd2e22e7f345a1c89fc8ae5a0fddaa87bb5f088794ccb23d6",
+          "mode": "L",
+          "range": [
+            0,
+            219
+          ]
+        },
+        "BaseColor": {
+          "sha256": "ec78a77e42c5fbecfe8b2ab56fd70ab068029fb1b228f8c059328a916fa89d10",
+          "mode": "RGB",
+          "range": [
+            10,
+            215
+          ]
+        },
+        "Normal": {
+          "sha256": "54046e5c62ff0452de1c1bef83c0fac2c62fcbfef1cd3bbc639228a17fbb6fc4",
+          "mode": "RGB",
+          "range": [
+            93,
+            255
+          ]
+        }
+      }
+    },
+    "Trim": {
+      "size": 2048,
+      "ORM_matches_RGB": true,
+      "normal_max_length_error": 0.008696019649505615,
+      "maps": {
+        "ORM": {
+          "sha256": "bf2624257dcace4d39e8a6afc9c23daa33ed6ac4174030a1fd031e811854b0bf",
+          "mode": "RGB",
+          "range": [
+            0,
+            255
+          ]
+        },
+        "AO": {
+          "sha256": "8034030b0e7097ec81094157a158fa304bdd76ff21495cb859e9b30b7e1fd033",
+          "mode": "L",
+          "range": [
+            53,
+            255
+          ]
+        },
+        "Roughness": {
+          "sha256": "f17145194b1a8915e7603534ba356a89370acf301541a276ac5236548a8ab20f",
+          "mode": "L",
+          "range": [
+            34,
+            180
+          ]
+        },
+        "Metallic": {
+          "sha256": "60bb04024d95286486bceb957b070a344a65409702d59c778f72e3a75319e7a4",
+          "mode": "L",
+          "range": [
+            0,
+            214
+          ]
+        },
+        "BaseColor": {
+          "sha256": "60f3d428db604ced912fc39244dfafd64cd842af023113229d6c4f5d323f10eb",
+          "mode": "RGB",
+          "range": [
+            19,
+            243
+          ]
+        },
+        "Normal": {
+          "sha256": "9bf97f5c93a617c1ebe857870bb1c18d9543a45ec3f5d7cd93746ed16f6ac7b1",
+          "mode": "RGB",
+          "range": [
+            96,
+            255
+          ]
+        }
+      }
+    },
+    "Glass": {
+      "size": 512,
+      "ORM_matches_RGB": true,
+      "normal_max_length_error": 1.537799835205078e-05,
+      "maps": {
+        "ORM": {
+          "sha256": "787ec2aed1edfad79e4b25e05024245a6b3410b2ea3f35cdb03f7aa461931e1c",
+          "mode": "RGB",
+          "range": [
+            0,
+            255
+          ]
+        },
+        "AO": {
+          "sha256": "c30c1997de874c3cfd83868619830798bbb99a67b6df568deb4b70c19338ec45",
+          "mode": "L",
+          "range": [
+            255,
+            255
+          ]
+        },
+        "Roughness": {
+          "sha256": "77809dc836deb5c325b3b166c824540b75715a5c6930aa161ad9be44a23f488c",
+          "mode": "L",
+          "range": [
+            26,
+            128
+          ]
+        },
+        "Metallic": {
+          "sha256": "9a381be714279c725b7bb93f92f0922e77fa73381a39e169d4e962ce330f060a",
+          "mode": "L",
+          "range": [
+            0,
+            31
+          ]
+        },
+        "BaseColor": {
+          "sha256": "88cc1b75f9f94be374979178652be2f077137f2a876b2d38e77bf877d87feb75",
+          "mode": "RGB",
+          "range": [
+            65,
+            183
+          ]
+        },
+        "Normal": {
+          "sha256": "90b0bc2ef179b697a41df311b50c31645ddabef6bcb68285ddec7dd36f28ab74",
+          "mode": "RGB",
+          "range": [
+            128,
+            255
+          ]
+        }
+      }
+    }
+  },
+  "metric": "UV anisotropy is the singular value ratio of the UV-to-surface Jacobian, weighted by triangle area. Area includes internal and occluded faces.",
+  "J8F.glb": {
+    "embedded_maps": {
+      "J8F_Fairing_BaseColor": {
+        "size": 4096,
+        "sha256": "2eb899afcc39bf946cfb01ec1076c47aa9218292b7d9f32fe0faec872468736f"
+      },
+      "J8F_Fairing_ORM": {
+        "size": 4096,
+        "sha256": "b3117770c61a4351a7dfdfb7c961423f040c78b5693c2fffc165c9891409c699"
+      },
+      "J8F_Fairing_Normal": {
+        "size": 4096,
+        "sha256": "65200f0740ceaecc364ba2aaee5ab4257e8fc9afdd0e4fd84291e6709abcc30b"
+      },
+      "J8F_Trim_BaseColor": {
+        "size": 2048,
+        "sha256": "60f3d428db604ced912fc39244dfafd64cd842af023113229d6c4f5d323f10eb"
+      },
+      "J8F_Trim_ORM": {
+        "size": 2048,
+        "sha256": "bf2624257dcace4d39e8a6afc9c23daa33ed6ac4174030a1fd031e811854b0bf"
+      },
+      "J8F_Trim_Normal": {
+        "size": 2048,
+        "sha256": "9bf97f5c93a617c1ebe857870bb1c18d9543a45ec3f5d7cd93746ed16f6ac7b1"
+      },
+      "J8F_Glass_BaseColor": {
+        "size": 512,
+        "sha256": "88cc1b75f9f94be374979178652be2f077137f2a876b2d38e77bf877d87feb75"
+      },
+      "J8F_Glass_ORM": {
+        "size": 512,
+        "sha256": "787ec2aed1edfad79e4b25e05024245a6b3410b2ea3f35cdb03f7aa461931e1c"
+      },
+      "J8F_Glass_Normal": {
+        "size": 512,
+        "sha256": "90b0bc2ef179b697a41df311b50c31645ddabef6bcb68285ddec7dd36f28ab74"
+      },
+      "J8F_Cabin_BaseColor": {
+        "size": 2048,
+        "sha256": "ec78a77e42c5fbecfe8b2ab56fd70ab068029fb1b228f8c059328a916fa89d10"
+      },
+      "J8F_Cabin_ORM": {
+        "size": 2048,
+        "sha256": "10ac4a1f60dcf0f248b5389ff7aceffcb316eec37a74cf277d45eecfa5a0cb94"
+      },
+      "J8F_Cabin_Normal": {
+        "size": 2048,
+        "sha256": "54046e5c62ff0452de1c1bef83c0fac2c62fcbfef1cd3bbc639228a17fbb6fc4"
+      },
+      "J8F_Flight_BaseColor": {
+        "size": 4096,
+        "sha256": "6a6a1914983c81ccf624d2ad0a2cd105a0fb94b06999d29360509860ad8e47ad"
+      },
+      "J8F_Flight_ORM": {
+        "size": 4096,
+        "sha256": "d86f2a519d82f01bd6f649a74b595c732a047ddbc4bc21c202cb1e0174ac48b9"
+      },
+      "J8F_Flight_Normal": {
+        "size": 4096,
+        "sha256": "f5467a441d26f338ef0a70130f1dc56e3e3614499b6182f6ce0248f38a14bf58"
+      },
+      "J8F_Tail_BaseColor": {
+        "size": 4096,
+        "sha256": "3337669fcb5532cd28fb5eda0b4909a8477eb77a8aba57365096977bf7116580"
+      },
+      "J8F_Tail_ORM": {
+        "size": 4096,
+        "sha256": "21d567d48fb8b63564aa4db0e6f1e70ad8f3bcfb960995efb0a7fda18c573d19"
+      },
+      "J8F_Tail_Normal": {
+        "size": 4096,
+        "sha256": "6424374b5c94bfe2bda78f3a827ad44d20aa90dbbb1a5c486ec3cc2e40cf2bbf"
+      },
+      "J8F_Hotmetal_BaseColor": {
+        "size": 2048,
+        "sha256": "483c955557dddf9568b85b1b58d3405a46fb0360dd45cb6e717d224ed5593858"
+      },
+      "J8F_Hotmetal_ORM": {
+        "size": 2048,
+        "sha256": "079737da4353ee5fa963cf8fa41060c0256d84c89bbe618a692b8ce6a6db197d"
+      },
+      "J8F_Hotmetal_Normal": {
+        "size": 2048,
+        "sha256": "9dcdad463fa857bd9c081cdbc7c1e955a5718eee0ea701574f2734e07e02a9b8"
+      },
+      "J8F_Body_BaseColor": {
+        "size": 4096,
+        "sha256": "4a131f2191d097a51f4e3848d02ac7fd75fd95e74b1d983491211bbff82ae6e3"
+      },
+      "J8F_Body_ORM": {
+        "size": 4096,
+        "sha256": "6e18b2e1eefae7d85bf837ecd68b29579e4738168a4ade6a0caa8ff93b90a2e3"
+      },
+      "J8F_Body_Normal": {
+        "size": 4096,
+        "sha256": "233fe29468b966c92e90836017d4bb6a3b146adaa9f113f96011c87586963b1c"
+      },
+      "J8F_Gear_BaseColor": {
+        "size": 2048,
+        "sha256": "9e74f3251e50088d74e8bb85610e2161293428d4966e29c46581268813223325"
+      },
+      "J8F_Gear_ORM": {
+        "size": 2048,
+        "sha256": "07d155d97b314e60fa1b444bd5f6bd67aa2fe64ca5874e698bd13497fa142627"
+      },
+      "J8F_Gear_Normal": {
+        "size": 2048,
+        "sha256": "d985e8eb866907e8502be7d9e96ebf35a6590a05714325ad2bcdeb8010068ad6"
+      }
+    },
+    "uv_anisotropy": {
+      "Fairing": {
+        "surface_m2": 69.20680534558548,
+        "p50_p90_p95_p99": [
+          1.1733,
+          1.859,
+          1.9523,
+          2.0372
+        ],
+        "percent_area_above_2": 1.0689,
+        "percent_area_above_4": 0.2709
+      },
+      "Trim": {
+        "surface_m2": 15.535715031662772,
+        "p50_p90_p95_p99": [
+          1.1509,
+          2.3941,
+          3.8823,
+          6.4025
+        ],
+        "percent_area_above_2": 11.5785,
+        "percent_area_above_4": 4.5857
+      },
+      "Glass": {
+        "surface_m2": 5.676130186909928,
+        "p50_p90_p95_p99": [
+          1.0524,
+          1.5266,
+          1.7291,
+          2.9448
+        ],
+        "percent_area_above_2": 3.1208,
+        "percent_area_above_4": 0.6191
+      },
+      "Cabin": {
+        "surface_m2": 16.836447644031022,
+        "p50_p90_p95_p99": [
+          1.0181,
+          1.1292,
+          1.2663,
+          1.6634
+        ],
+        "percent_area_above_2": 0.2018,
+        "percent_area_above_4": 0.0148
+      },
+      "Flight": {
+        "surface_m2": 65.94332509211736,
+        "p50_p90_p95_p99": [
+          1.0051,
+          1.4605,
+          1.7482,
+          1.7536
+        ],
+        "percent_area_above_2": 0.701,
+        "percent_area_above_4": 0.1515
+      },
+      "Tail": {
+        "surface_m2": 47.2119655131764,
+        "p50_p90_p95_p99": [
+          1.004,
+          1.1542,
+          1.3285,
+          1.8169
+        ],
+        "percent_area_above_2": 0.3357,
+        "percent_area_above_4": 0.0904
+      },
+      "Hotmetal": {
+        "surface_m2": 22.39576406040352,
+        "p50_p90_p95_p99": [
+          1.076,
+          1.5062,
+          1.6403,
+          2.3342
+        ],
+        "percent_area_above_2": 1.7742,
+        "percent_area_above_4": 0.0595
+      },
+      "Body": {
+        "surface_m2": 91.19275091230399,
+        "p50_p90_p95_p99": [
+          1.1596,
+          1.52,
+          1.8471,
+          2.3634
+        ],
+        "percent_area_above_2": 4.4664,
+        "percent_area_above_4": 0.0861
+      },
+      "Gear": {
+        "surface_m2": 45.79121976716277,
+        "p50_p90_p95_p99": [
+          1.0158,
+          1.1974,
+          1.3715,
+          3.0165
+        ],
+        "percent_area_above_2": 1.7342,
+        "percent_area_above_4": 0.16
+      },
+      "all": {
+        "surface_m2": 379.79012355335334,
+        "p50_p90_p95_p99": [
+          1.0556,
+          1.511,
+          1.8041,
+          2.5093
+        ],
+        "percent_area_above_2": 2.2736,
+        "percent_area_above_4": 0.3279
+      }
+    }
+  },
+  "J8F_LOD1.glb": {
+    "embedded_maps": {
+      "J8F_Fairing_BaseColor": {
+        "size": 2048,
+        "sha256": "b197990573892d6072f9fa17148953e6c54bf2abc0716b84e350eb97621e1ab1"
+      },
+      "J8F_Fairing_ORM": {
+        "size": 2048,
+        "sha256": "62810a023b1f77a2d1213e12bff017eff96ad5982ccb56961255d049abf9f721"
+      },
+      "J8F_Fairing_Normal": {
+        "size": 2048,
+        "sha256": "bc445649e0fbe626db76cded5f3ae0b6c10dc9c26a5f0eb6bffbe3ab51bde8a8"
+      },
+      "J8F_Trim_BaseColor": {
+        "size": 512,
+        "sha256": "9ab48292853e65c054489d13d13010b355b4af648e028b074f6fa56a06ac725b"
+      },
+      "J8F_Trim_ORM": {
+        "size": 512,
+        "sha256": "1d36cb03b4f46d1d53cebb2445f81023502ccf218012a3e9e76119d4600fbaec"
+      },
+      "J8F_Trim_Normal": {
+        "size": 512,
+        "sha256": "ba9e165f20fce17d2427a54fc1eb14b26d3fd6e1e7352a4cc041ab43f7e2212f"
+      },
+      "J8F_Glass_BaseColor": {
+        "size": 512,
+        "sha256": "88cc1b75f9f94be374979178652be2f077137f2a876b2d38e77bf877d87feb75"
+      },
+      "J8F_Glass_ORM": {
+        "size": 512,
+        "sha256": "787ec2aed1edfad79e4b25e05024245a6b3410b2ea3f35cdb03f7aa461931e1c"
+      },
+      "J8F_Glass_Normal": {
+        "size": 512,
+        "sha256": "90b0bc2ef179b697a41df311b50c31645ddabef6bcb68285ddec7dd36f28ab74"
+      },
+      "J8F_Cabin_BaseColor": {
+        "size": 512,
+        "sha256": "82642b03e25a978af912605ced0529825e6d9fa29827603bac8525055d62373b"
+      },
+      "J8F_Cabin_ORM": {
+        "size": 512,
+        "sha256": "41c0b6df9d5c66f16655b0b5ee22755bfa69ea2d5c1a1f761685ec2a63124738"
+      },
+      "J8F_Cabin_Normal": {
+        "size": 512,
+        "sha256": "938cd21293f9168d4defcb374b0b4b1806d1967342281725565e44e1e4ade32c"
+      },
+      "J8F_Flight_BaseColor": {
+        "size": 2048,
+        "sha256": "459f1645cad555bb7095fce064d5fe4c5170980f82e2fc44b7dc0264c8a8104d"
+      },
+      "J8F_Flight_ORM": {
+        "size": 2048,
+        "sha256": "a02fa9f954ae0fd177aeb01e548915ad7cc9345234ffc2bfc26a114a6892b488"
+      },
+      "J8F_Flight_Normal": {
+        "size": 2048,
+        "sha256": "75907ab458f4b3ae9282d56b5cbb64c18c690c0a0397230a41ebecb56c30629c"
+      },
+      "J8F_Tail_BaseColor": {
+        "size": 2048,
+        "sha256": "7d7c6da111890222123f28516b916141e6d3bcea8c6047b5ba54ebe1f9465f70"
+      },
+      "J8F_Tail_ORM": {
+        "size": 2048,
+        "sha256": "15b910e67dba2b19305b7827b45c485fb33900481706911081426f86be865c61"
+      },
+      "J8F_Tail_Normal": {
+        "size": 2048,
+        "sha256": "b0b1e0db77a46aad8f71bebef1dbf9f1c03bc121e11737e8c3c760ca10d83e41"
+      },
+      "J8F_Hotmetal_BaseColor": {
+        "size": 1024,
+        "sha256": "8796c3dcf4e81a87e1302aa673c3d5c5291d8283a903bbbefb46ac8667afed3e"
+      },
+      "J8F_Hotmetal_ORM": {
+        "size": 1024,
+        "sha256": "5d3e322360484eeb3c131d3a09efab6f3aaec8682d109ac5cc85e7e9722e4532"
+      },
+      "J8F_Hotmetal_Normal": {
+        "size": 1024,
+        "sha256": "33c04d7fe270e93d6162aa3c648430a4b3300651bb2036c3a6405b3aeb6a72ab"
+      },
+      "J8F_Body_BaseColor": {
+        "size": 2048,
+        "sha256": "7f917dd085ed549132241663865d15a5eb23f5b56a60baceaeda7daf96d1024e"
+      },
+      "J8F_Body_ORM": {
+        "size": 2048,
+        "sha256": "78acb265d72080df3838f6120935d87aadbc2b68ab86bd6d1a60699994ae905e"
+      },
+      "J8F_Body_Normal": {
+        "size": 2048,
+        "sha256": "ebf645ccb4a2c29b1271b0c6b96efe85ea8020c0b444309f4e3c1f77d0d803d8"
+      },
+      "J8F_Gear_BaseColor": {
+        "size": 1024,
+        "sha256": "2328f6fc3a3ee9776f437e0cbc1d076ce22dc3589aa5d062757e863a50164a6e"
+      },
+      "J8F_Gear_ORM": {
+        "size": 1024,
+        "sha256": "9c84288f862421347d58f55dc3ca7a3e52fb54b23208a3e0597ae3f2fb67c9e1"
+      },
+      "J8F_Gear_Normal": {
+        "size": 1024,
+        "sha256": "7d1c32741f343166141e1c193c5e016c596766f6ef4ca31640b7162701883606"
+      }
+    },
+    "uv_anisotropy": {
+      "Fairing": {
+        "surface_m2": 68.90364302953597,
+        "p50_p90_p95_p99": [
+          1.1666,
+          1.8103,
+          1.9416,
+          2.5978
+        ],
+        "percent_area_above_2": 1.7859,
+        "percent_area_above_4": 0.4212
+      },
+      "Trim": {
+        "surface_m2": 14.553447978171452,
+        "p50_p90_p95_p99": [
+          1.1682,
+          2.7067,
+          4.1651,
+          7.5851
+        ],
+        "percent_area_above_2": 13.5596,
+        "percent_area_above_4": 5.6627
+      },
+      "Glass": {
+        "surface_m2": 5.671885409458969,
+        "p50_p90_p95_p99": [
+          1.0529,
+          1.5326,
+          1.7258,
+          3.0552
+        ],
+        "percent_area_above_2": 3.1613,
+        "percent_area_above_4": 0.6714
+      },
+      "Cabin": {
+        "surface_m2": 14.823272688060468,
+        "p50_p90_p95_p99": [
+          1.0216,
+          1.2567,
+          1.5224,
+          2.1458
+        ],
+        "percent_area_above_2": 1.5415,
+        "percent_area_above_4": 0.1754
+      },
+      "Flight": {
+        "surface_m2": 65.86934854820402,
+        "p50_p90_p95_p99": [
+          1.0051,
+          1.4449,
+          1.7485,
+          1.7526
+        ],
+        "percent_area_above_2": 0.4893,
+        "percent_area_above_4": 0.0776
+      },
+      "Tail": {
+        "surface_m2": 47.15454112946118,
+        "p50_p90_p95_p99": [
+          1.0037,
+          1.1402,
+          1.3285,
+          1.8153
+        ],
+        "percent_area_above_2": 0.1914,
+        "percent_area_above_4": 0.0905
+      },
+      "Hotmetal": {
+        "surface_m2": 21.76746880193951,
+        "p50_p90_p95_p99": [
+          1.1037,
+          1.5345,
+          1.7009,
+          2.7961
+        ],
+        "percent_area_above_2": 2.9058,
+        "percent_area_above_4": 0.0441
+      },
+      "Body": {
+        "surface_m2": 91.09699948086228,
+        "p50_p90_p95_p99": [
+          1.161,
+          1.4905,
+          1.9341,
+          2.236
+        ],
+        "percent_area_above_2": 4.1536,
+        "percent_area_above_4": 0.0854
+      },
+      "Gear": {
+        "surface_m2": 44.70225333105363,
+        "p50_p90_p95_p99": [
+          1.0135,
+          1.3462,
+          1.6658,
+          3.5104
+        ],
+        "percent_area_above_2": 3.4412,
+        "percent_area_above_4": 0.5767
+      },
+      "all": {
+        "surface_m2": 374.5428603967475,
+        "p50_p90_p95_p99": [
+          1.0614,
+          1.4995,
+          1.81,
+          2.7497
+        ],
+        "percent_area_above_2": 2.6643,
+        "percent_area_above_4": 0.4318
+      }
+    }
+  }
+}

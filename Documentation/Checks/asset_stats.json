@@ -1,0 +1,99 @@
+{
+  "groups": {
+    "Fuselage": {
+      "objects": 6,
+      "faces": 18309,
+      "triangles": 36898
+    },
+    "Nose": {
+      "objects": 4,
+      "faces": 3120,
+      "triangles": 6508
+    },
+    "Canopy": {
+      "objects": 22,
+      "faces": 11678,
+      "triangles": 23484
+    },
+    "Cockpit": {
+      "objects": 28,
+      "faces": 12320,
+      "triangles": 28420
+    },
+    "Left_Wing": {
+      "objects": 6,
+      "faces": 5052,
+      "triangles": 10104
+    },
+    "Right_Wing": {
+      "objects": 6,
+      "faces": 5052,
+      "triangles": 10104
+    },
+    "Vertical_Tail": {
+      "objects": 5,
+      "faces": 5603,
+      "triangles": 11306
+    },
+    "Horizontal_Tail": {
+      "objects": 8,
+      "faces": 4080,
+      "triangles": 8192
+    },
+    "Air_Intakes": {
+      "objects": 12,
+      "faces": 5032,
+      "triangles": 10568
+    },
+    "Engine_Exterior": {
+      "objects": 26,
+      "faces": 14660,
+      "triangles": 29720
+    },
+    "Landing_Gear": {
+      "objects": 38,
+      "faces": 38188,
+      "triangles": 84260
+    },
+    "Control_Surfaces": {
+      "objects": 7,
+      "faces": 2574,
+      "triangles": 5148
+    },
+    "Antennas": {
+      "objects": 3,
+      "faces": 482,
+      "triangles": 1044
+    },
+    "Surface_Details": {
+      "objects": 18,
+      "faces": 5806,
+      "triangles": 12128
+    },
+    "External_Markers": {
+      "objects": 5,
+      "faces": 816,
+      "triangles": 1424
+    }
+  },
+  "minimum": [
+    -10.760000169277191,
+    -4.670000076293945,
+    0.0
+  ],
+  "maximum": [
+    10.760000228881836,
+    4.670000076293945,
+    5.409999810159206
+  ],
+  "size": [
+    21.520000398159027,
+    9.34000015258789,
+    5.409999810159206
+  ],
+  "uv_objects": 194,
+  "missing": [],
+  "faces": 132772,
+  "objects": 194,
+  "triangles": 279308
+}

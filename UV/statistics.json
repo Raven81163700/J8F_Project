@@ -1,0 +1,92 @@
+{
+  "Body": {
+    "size": 4096,
+    "rectangles": 14,
+    "density": 355.523,
+    "padding_pixels": 9,
+    "rect_fill": 0.8311,
+    "faces": 19406,
+    "area_fraction": 0.80466,
+    "reversed_patches_faces": 3
+  },
+  "Flight": {
+    "size": 4096,
+    "rectangles": 154,
+    "density": 299.01,
+    "padding_pixels": 9,
+    "rect_fill": 0.685,
+    "faces": 9572,
+    "area_fraction": 0.30663,
+    "reversed_patches_faces": 4786
+  },
+  "Fairing": {
+    "size": 4096,
+    "rectangles": 89,
+    "density": 357.667,
+    "padding_pixels": 9,
+    "rect_fill": 0.8008,
+    "faces": 8864,
+    "area_fraction": 0.71024,
+    "reversed_patches_faces": 3431
+  },
+  "Tail": {
+    "size": 4096,
+    "rectangles": 39,
+    "density": 366.554,
+    "padding_pixels": 9,
+    "rect_fill": 0.7482,
+    "faces": 7457,
+    "area_fraction": 0.38816,
+    "reversed_patches_faces": 3710
+  },
+  "Hotmetal": {
+    "size": 2048,
+    "rectangles": 419,
+    "density": 376.397,
+    "padding_pixels": 6,
+    "rect_fill": 0.7533,
+    "faces": 14660,
+    "area_fraction": 0.66783,
+    "reversed_patches_faces": 2456
+  },
+  "Gear": {
+    "size": 2048,
+    "rectangles": 1297,
+    "density": 208.349,
+    "padding_pixels": 6,
+    "rect_fill": 0.6169,
+    "faces": 38188,
+    "area_fraction": 0.50317,
+    "reversed_patches_faces": 457
+  },
+  "Cabin": {
+    "size": 2048,
+    "rectangles": 691,
+    "density": 388.593,
+    "padding_pixels": 6,
+    "rect_fill": 0.5809,
+    "faces": 12320,
+    "area_fraction": 0.51883,
+    "reversed_patches_faces": 639
+  },
+  "Trim": {
+    "size": 2048,
+    "rectangles": 356,
+    "density": 419.474,
+    "padding_pixels": 6,
+    "rect_fill": 0.6984,
+    "faces": 17665,
+    "area_fraction": 0.6593,
+    "reversed_patches_faces": 1892
+  },
+  "Glass": {
+    "size": 512,
+    "rectangles": 12,
+    "density": 152.222,
+    "padding_pixels": 4,
+    "rect_fill": 0.5309,
+    "faces": 4640,
+    "area_fraction": 0.52003,
+    "reversed_patches_faces": 2320
+  }
+}

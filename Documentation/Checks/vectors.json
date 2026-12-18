@@ -1,0 +1,47 @@
+{
+  "Body": {
+    "groups": 14,
+    "edges": 39919,
+    "faces": 19406
+  },
+  "Flight": {
+    "groups": 154,
+    "edges": 20836,
+    "faces": 9572
+  },
+  "Fairing": {
+    "groups": 89,
+    "edges": 19381,
+    "faces": 8864
+  },
+  "Tail": {
+    "groups": 39,
+    "edges": 16168,
+    "faces": 7457
+  },
+  "Hotmetal": {
+    "groups": 419,
+    "edges": 34631,
+    "faces": 14660
+  },
+  "Gear": {
+    "groups": 1297,
+    "edges": 95241,
+    "faces": 38188
+  },
+  "Cabin": {
+    "groups": 691,
+    "edges": 33755,
+    "faces": 12320
+  },
+  "Trim": {
+    "groups": 356,
+    "edges": 41138,
+    "faces": 17665
+  },
+  "Glass": {
+    "groups": 12,
+    "edges": 9832,
+    "faces": 4640
+  }
+}

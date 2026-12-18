@@ -1,0 +1,353 @@
+{
+  "01_Front": {
+    "name": "正面",
+    "pixels": [
+      3200,
+      2100
+    ],
+    "mode": "RGB8",
+    "sha256": "e243b2b6766fb3f46e65711354595bb3c334d2bba1d035f0437a1bee65470b93",
+    "luma_8bit_pct_1_50_99": [
+      0.0,
+      97.0,
+      198.0
+    ],
+    "thumbnail_mean_delta_8bit": 0.728,
+    "ortho_background_margins_ltrb_approx_px": [
+      146,
+      207,
+      146,
+      208
+    ]
+  },
+  "02_Rear": {
+    "name": "后面",
+    "pixels": [
+      3200,
+      2100
+    ],
+    "mode": "RGB8",
+    "sha256": "f0d5302453494b91ae195fe66b478cdd6c97f4c738fecec587f61afd63e6ee2a",
+    "luma_8bit_pct_1_50_99": [
+      0.0,
+      97.0,
+      194.0
+    ],
+    "thumbnail_mean_delta_8bit": 0.742,
+    "ortho_background_margins_ltrb_approx_px": [
+      146,
+      207,
+      146,
+      208
+    ]
+  },
+  "03_Left": {
+    "name": "左侧",
+    "pixels": [
+      4200,
+      1640
+    ],
+    "mode": "RGB8",
+    "sha256": "893a8288891c37069186b625f54e6c67424d9a8674d43d5763a1b8604ddef388",
+    "luma_8bit_pct_1_50_99": [
+      49.0,
+      97.0,
+      195.0
+    ],
+    "thumbnail_mean_delta_8bit": 0.681,
+    "ortho_background_margins_ltrb_approx_px": [
+      192,
+      340,
+      192,
+      340
+    ]
+  },
+  "04_Right": {
+    "name": "右侧",
+    "pixels": [
+      4200,
+      1640
+    ],
+    "mode": "RGB8",
+    "sha256": "f3c6b8da40463b4d2027e729c81d251c062785c9642e68c0c629a87c4b895422",
+    "luma_8bit_pct_1_50_99": [
+      32.0,
+      97.0,
+      204.0
+    ],
+    "thumbnail_mean_delta_8bit": 0.668,
+    "ortho_background_margins_ltrb_approx_px": [
+      192,
+      340,
+      192,
+      340
+    ]
+  },
+  "05_Top": {
+    "name": "顶部",
+    "pixels": [
+      4000,
+      2048
+    ],
+    "mode": "RGB8",
+    "sha256": "5a434508e2ac4915bbce98a3490d07560b07d8a627bea6f7b6d5f5b051784ff6",
+    "luma_8bit_pct_1_50_99": [
+      70.0,
+      98.0,
+      194.0
+    ],
+    "thumbnail_mean_delta_8bit": 0.753,
+    "ortho_background_margins_ltrb_approx_px": [
+      183,
+      235,
+      183,
+      235
+    ]
+  },
+  "06_Bottom": {
+    "name": "底部",
+    "pixels": [
+      4000,
+      2048
+    ],
+    "mode": "RGB8",
+    "sha256": "8ffce126654dc28141ccf23455047d13f3c9ec8e844a5498a6028aece84be5bf",
+    "luma_8bit_pct_1_50_99": [
+      45.0,
+      97.0,
+      174.0
+    ],
+    "thumbnail_mean_delta_8bit": 0.767,
+    "ortho_background_margins_ltrb_approx_px": [
+      183,
+      235,
+      183,
+      235
+    ]
+  },
+  "07_Port_45": {
+    "name": "左前 45°",
+    "pixels": [
+      3600,
+      2025
+    ],
+    "mode": "RGB8",
+    "sha256": "5a4eee4af98dd9043703f8995acc2b9d54ddbe9080a1b032f90713db0c45763e",
+    "luma_8bit_pct_1_50_99": [
+      23.0,
+      56.0,
+      195.0
+    ],
+    "thumbnail_mean_delta_8bit": 0.79
+  },
+  "08_Aft_45": {
+    "name": "右后 45°",
+    "pixels": [
+      3600,
+      2025
+    ],
+    "mode": "RGB8",
+    "sha256": "46f6f3660380e2c34a25f1e6a091f99c51e7c9b4282f38c1f0ee5f8ff773fbcb",
+    "luma_8bit_pct_1_50_99": [
+      29.0,
+      71.0,
+      206.0
+    ],
+    "thumbnail_mean_delta_8bit": 0.789
+  },
+  "09_Canopy": {
+    "name": "风挡与舱盖",
+    "pixels": [
+      2880,
+      1800
+    ],
+    "mode": "RGB8",
+    "sha256": "53196776159e7e68fe66cda1a6e6659d9500283ef189e67f097f304969b90f73",
+    "luma_8bit_pct_1_50_99": [
+      39.0,
+      108.0,
+      198.0
+    ],
+    "thumbnail_mean_delta_8bit": 1.054
+  },
+  "10_Gear": {
+    "name": "主起落架",
+    "pixels": [
+      2880,
+      1800
+    ],
+    "mode": "RGB8",
+    "sha256": "edbc92992f5e5cc201dc2c9c2fb7711c06f5cb297452606166eec7abb3194c92",
+    "luma_8bit_pct_1_50_99": [
+      3.0,
+      100.0,
+      189.0
+    ],
+    "thumbnail_mean_delta_8bit": 0.883
+  },
+  "11_Intake": {
+    "name": "进气口",
+    "pixels": [
+      2880,
+      1800
+    ],
+    "mode": "RGB8",
+    "sha256": "13f212c6b46bd503eed45ed320c17173cc63af1c72c5e85cd71b10ccdf003cff",
+    "luma_8bit_pct_1_50_99": [
+      0.0,
+      155.0,
+      196.0
+    ],
+    "thumbnail_mean_delta_8bit": 1.141
+  },
+  "12_Exhaust": {
+    "name": "尾后金属",
+    "pixels": [
+      2880,
+      1800
+    ],
+    "mode": "RGB8",
+    "sha256": "532690ca62fa4250196f13b4b81cdff32966ab331925de4171d58c7a0c6e190b",
+    "luma_8bit_pct_1_50_99": [
+      0.0,
+      119.0,
+      219.0
+    ],
+    "thumbnail_mean_delta_8bit": 1.138
+  },
+  "13_Quarter": {
+    "name": "全机斜视",
+    "pixels": [
+      4200,
+      2184
+    ],
+    "mode": "RGB8",
+    "sha256": "887404b4dcdfff52af175103a855dae1085560c2daffa3a122c0cfec2766cbe2",
+    "luma_8bit_pct_1_50_99": [
+      25.0,
+      57.0,
+      195.0
+    ],
+    "thumbnail_mean_delta_8bit": 0.736
+  },
+  "14_Above": {
+    "name": "右前俯视",
+    "pixels": [
+      3600,
+      2700
+    ],
+    "mode": "RGB8",
+    "sha256": "1b82a749633caa0e9c749933d353e059ce3d1e7cd79075e1132034801ac0dcea",
+    "luma_8bit_pct_1_50_99": [
+      32.0,
+      74.0,
+      195.0
+    ],
+    "thumbnail_mean_delta_8bit": 0.921
+  },
+  "15_Nose_gear": {
+    "name": "前起落架",
+    "pixels": [
+      2520,
+      1890
+    ],
+    "mode": "RGB8",
+    "sha256": "13f850531c09a59a9935350d42866f2b164d408ce0d4e487db64602c6b188049",
+    "luma_8bit_pct_1_50_99": [
+      13.0,
+      120.0,
+      189.0
+    ],
+    "thumbnail_mean_delta_8bit": 0.879
+  },
+  "16_Fin": {
+    "name": "垂尾",
+    "pixels": [
+      3000,
+      1800
+    ],
+    "mode": "RGB8",
+    "sha256": "d9a74d9ee91844869614e3fe5e5ad684a2159d898a3040721bfd2672e0603bd1",
+    "luma_8bit_pct_1_50_99": [
+      14.0,
+      74.0,
+      198.0
+    ],
+    "thumbnail_mean_delta_8bit": 1.003
+  },
+  "17_Interior": {
+    "name": "座舱内饰",
+    "pixels": [
+      2880,
+      1920
+    ],
+    "mode": "RGB8",
+    "sha256": "c80d2910bb0b9b087d7ac85805225b5904e812c7477afe8e004ebfc0946232ab",
+    "luma_8bit_pct_1_50_99": [
+      1.0,
+      105.0,
+      138.0
+    ],
+    "thumbnail_mean_delta_8bit": 1.069
+  },
+  "18_Wing": {
+    "name": "主翼表面",
+    "pixels": [
+      3200,
+      2080
+    ],
+    "mode": "RGB8",
+    "sha256": "e8222a921a9963ac8e0b92e0b163300ece2b067b214e453d7f1c67882e9aec0e",
+    "luma_8bit_pct_1_50_99": [
+      25.0,
+      143.0,
+      183.0
+    ],
+    "thumbnail_mean_delta_8bit": 1.102
+  },
+  "19_Profile": {
+    "name": "地面侧影",
+    "pixels": [
+      4200,
+      1876
+    ],
+    "mode": "RGB8",
+    "sha256": "48b1fd4fe4ef81eb12c885a5bf3e0d77855727bfed3b54f71e328fef39378d6c",
+    "luma_8bit_pct_1_50_99": [
+      34.0,
+      52.0,
+      196.0
+    ],
+    "thumbnail_mean_delta_8bit": 0.703
+  },
+  "20_Nose": {
+    "name": "右前机身",
+    "pixels": [
+      3440,
+      1935
+    ],
+    "mode": "RGB8",
+    "sha256": "71adf05cc5ba3c60439c6d56c53beb9d19406320a8ffed7bc115c82116d0d765",
+    "luma_8bit_pct_1_50_99": [
+      10.0,
+      71.0,
+      195.0
+    ],
+    "thumbnail_mean_delta_8bit": 0.722
+  },
+  "21_Seat": {
+    "name": "座椅与织带",
+    "pixels": [
+      2560,
+      1920
+    ],
+    "mode": "RGB8",
+    "sha256": "7e6cd3e846bca5a6f098a3879908902c601e8956799423261063089e50293f53",
+    "luma_8bit_pct_1_50_99": [
+      4.0,
+      103.0,
+      172.0
+    ],
+    "thumbnail_mean_delta_8bit": 1.205
+  }
+}

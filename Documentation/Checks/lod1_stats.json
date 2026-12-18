@@ -1,0 +1,1112 @@
+{
+  "triangles": 98973,
+  "vertices": 89187,
+  "groups": {
+    "Fairing": {
+      "triangles": 6464,
+      "vertices": 4344,
+      "original": 18286,
+      "parts": 15
+    },
+    "Trim": {
+      "triangles": 10443,
+      "vertices": 9179,
+      "original": 36014,
+      "parts": 54
+    },
+    "Glass": {
+      "triangles": 3738,
+      "vertices": 2141,
+      "original": 9280,
+      "parts": 2
+    },
+    "Cabin": {
+      "triangles": 7052,
+      "vertices": 8847,
+      "original": 28420,
+      "parts": 20
+    },
+    "Flight": {
+      "triangles": 5768,
+      "vertices": 4232,
+      "original": 19144,
+      "parts": 12
+    },
+    "Tail": {
+      "triangles": 4252,
+      "vertices": 2947,
+      "original": 15008,
+      "parts": 10
+    },
+    "Hotmetal": {
+      "triangles": 11993,
+      "vertices": 12716,
+      "original": 29720,
+      "parts": 24
+    },
+    "Body": {
+      "triangles": 15610,
+      "vertices": 8497,
+      "original": 39176,
+      "parts": 5
+    },
+    "Gear": {
+      "triangles": 33653,
+      "vertices": 36284,
+      "original": 84260,
+      "parts": 33
+    }
+  },
+  "stats": [
+    {
+      "name": "Intake · Cowl.L",
+      "original": 3922,
+      "triangles": 1412,
+      "error": 0.001867731916718185
+    },
+    {
+      "name": "Intake · Cowl.R",
+      "original": 3922,
+      "triangles": 1412,
+      "error": 0.0018859084229916334
+    },
+    {
+      "name": "Intake · Liner.L",
+      "original": 358,
+      "triangles": 128,
+      "error": 0.020012708380818367
+    },
+    {
+      "name": "Intake · Liner.R",
+      "original": 358,
+      "triangles": 128,
+      "error": 0.016587361693382263
+    },
+    {
+      "name": "Intake · Rolled rim.L",
+      "original": 504,
+      "triangles": 180,
+      "error": 0.004403932951390743
+    },
+    {
+      "name": "Intake · Rolled rim.R",
+      "original": 504,
+      "triangles": 180,
+      "error": 0.004476429428905249
+    },
+    {
+      "name": "Intake · Side recess.L",
+      "original": 240,
+      "triangles": 86,
+      "error": 0.008471756242215633
+    },
+    {
+      "name": "Intake · Side recess.R",
+      "original": 240,
+      "triangles": 86,
+      "error": 0.008464889600872993
+    },
+    {
+      "name": "Intake · Spacers.L",
+      "original": 180,
+      "triangles": 64,
+      "error": 0.005848881788551807
+    },
+    {
+      "name": "Intake · Spacers.R",
+      "original": 180,
+      "triangles": 64,
+      "error": 0.005848942324519157
+    },
+    {
+      "name": "Intake · Splitter.L",
+      "original": 80,
+      "triangles": 80,
+      "error": 0
+    },
+    {
+      "name": "Intake · Splitter.R",
+      "original": 80,
+      "triangles": 80,
+      "error": 0
+    },
+    {
+      "name": "Dorsal blade · Forward",
+      "original": 200,
+      "triangles": 58,
+      "error": 0.02014375478029251
+    },
+    {
+      "name": "Dorsal blade · Rear",
+      "original": 200,
+      "triangles": 58,
+      "error": 0.03290712833404541
+    },
+    {
+      "name": "Dorsal light",
+      "original": 644,
+      "triangles": 186,
+      "error": 0.04110731929540634
+    },
+    {
+      "name": "Canopy · Aft bow",
+      "original": 1456,
+      "triangles": 422,
+      "error": 0.0043623726814985275
+    },
+    {
+      "name": "Canopy · Aft bow · Rubber",
+      "original": 1496,
+      "triangles": 434,
+      "error": 0.007620356976985931
+    },
+    {
+      "name": "Canopy · Gasket.L",
+      "original": 476,
+      "triangles": 138,
+      "error": 0.0066011263988912106
+    },
+    {
+      "name": "Canopy · Gasket.R",
+      "original": 476,
+      "triangles": 138,
+      "error": 0.006588067393749952
+    },
+    {
+      "name": "Canopy · Glazing",
+      "original": 5328,
+      "triangles": 2146,
+      "error": 0.004026195965707302
+    },
+    {
+      "name": "Canopy · Rail.L",
+      "original": 360,
+      "triangles": 104,
+      "error": 0.0038295004051178694
+    },
+    {
+      "name": "Canopy · Rail.R",
+      "original": 360,
+      "triangles": 104,
+      "error": 0.0038292573299258947
+    },
+    {
+      "name": "Cabin · Inner bows",
+      "original": 1424,
+      "triangles": 730,
+      "error": 0.013239696621894836
+    },
+    {
+      "name": "Cabin · Sill.L",
+      "original": 860,
+      "triangles": 336,
+      "error": 0.004509754478931427
+    },
+    {
+      "name": "Cabin · Sill.R",
+      "original": 860,
+      "triangles": 348,
+      "error": 0.003384014591574669
+    },
+    {
+      "name": "Cockpit · Tub",
+      "original": 300,
+      "triangles": 75,
+      "error": 0.005487461574375629
+    },
+    {
+      "name": "Control column",
+      "original": 1580,
+      "triangles": 394,
+      "error": 0.01639985665678978
+    },
+    {
+      "name": "Dark display.1",
+      "original": 564,
+      "triangles": 140,
+      "error": 0.02698083221912384
+    },
+    {
+      "name": "Dark display.2",
+      "original": 564,
+      "triangles": 140,
+      "error": 0.026980817317962646
+    },
+    {
+      "name": "Dashboard",
+      "original": 248,
+      "triangles": 204,
+      "error": 0.0076604788191616535
+    },
+    {
+      "name": "Harness · Clasp",
+      "original": 508,
+      "triangles": 126,
+      "error": 0.06064692884683609
+    },
+    {
+      "name": "Harness.L",
+      "original": 1976,
+      "triangles": 494,
+      "error": 0.005840624682605267
+    },
+    {
+      "name": "Harness.R",
+      "original": 1976,
+      "triangles": 494,
+      "error": 0.005755741614848375
+    },
+    {
+      "name": "Instrument hood",
+      "original": 1800,
+      "triangles": 449,
+      "error": 0.011983903124928474
+    },
+    {
+      "name": "Rear deck",
+      "original": 608,
+      "triangles": 152,
+      "error": 0.020278682932257652
+    },
+    {
+      "name": "Seat · Cushions",
+      "original": 1440,
+      "triangles": 360,
+      "error": 0.0168087687343359
+    },
+    {
+      "name": "Seat · Headrest",
+      "original": 1332,
+      "triangles": 526,
+      "error": 0.11939333379268646
+    },
+    {
+      "name": "Seat · Shell",
+      "original": 984,
+      "triangles": 396,
+      "error": 0.03092039003968239
+    },
+    {
+      "name": "Side console.L",
+      "original": 1456,
+      "triangles": 720,
+      "error": 0.016879422590136528
+    },
+    {
+      "name": "Side console.R",
+      "original": 1456,
+      "triangles": 720,
+      "error": 0.01687954179942608
+    },
+    {
+      "name": "Sill.L",
+      "original": 496,
+      "triangles": 124,
+      "error": 0.005378643050789833
+    },
+    {
+      "name": "Sill.R",
+      "original": 496,
+      "triangles": 124,
+      "error": 0.005302537698298693
+    },
+    {
+      "name": "Windshield · Apron.L",
+      "original": 42,
+      "triangles": 12,
+      "error": 0.010084293782711029
+    },
+    {
+      "name": "Windshield · Apron.R",
+      "original": 42,
+      "triangles": 12,
+      "error": 0.01101695466786623
+    },
+    {
+      "name": "Windshield · Arch",
+      "original": 1456,
+      "triangles": 422,
+      "error": 0.004562027286738157
+    },
+    {
+      "name": "Windshield · Arch · Rubber",
+      "original": 1496,
+      "triangles": 434,
+      "error": 0.008508892729878426
+    },
+    {
+      "name": "Windshield · Foot",
+      "original": 1456,
+      "triangles": 421,
+      "error": 0.003344298107549548
+    },
+    {
+      "name": "Windshield · Foot · Rubber",
+      "original": 1496,
+      "triangles": 434,
+      "error": 0.0037062414921820164
+    },
+    {
+      "name": "Windshield · Gasket.L",
+      "original": 316,
+      "triangles": 92,
+      "error": 0.015459367074072361
+    },
+    {
+      "name": "Windshield · Gasket.R",
+      "original": 316,
+      "triangles": 92,
+      "error": 0.014186137355864048
+    },
+    {
+      "name": "Windshield · Glazing",
+      "original": 3952,
+      "triangles": 1592,
+      "error": 0.0048726340755820274
+    },
+    {
+      "name": "Windshield · Liner.L",
+      "original": 476,
+      "triangles": 138,
+      "error": 0.007545640226453543
+    },
+    {
+      "name": "Windshield · Liner.R",
+      "original": 476,
+      "triangles": 138,
+      "error": 0.007728873286396265
+    },
+    {
+      "name": "Windshield · Post.L",
+      "original": 740,
+      "triangles": 214,
+      "error": 0.005992468912154436
+    },
+    {
+      "name": "Windshield · Post.R",
+      "original": 740,
+      "triangles": 214,
+      "error": 0.00642233295366168
+    },
+    {
+      "name": "Windshield · Rail.L",
+      "original": 264,
+      "triangles": 77,
+      "error": 0.004966157488524914
+    },
+    {
+      "name": "Windshield · Rail.R",
+      "original": 264,
+      "triangles": 77,
+      "error": 0.004965497180819511
+    },
+    {
+      "name": "Aileron.L",
+      "original": 568,
+      "triangles": 170,
+      "error": 0.009362390264868736
+    },
+    {
+      "name": "Aileron.R",
+      "original": 568,
+      "triangles": 170,
+      "error": 0.009362360462546349
+    },
+    {
+      "name": "Flap · Inboard.L",
+      "original": 568,
+      "triangles": 170,
+      "error": 0.012551461346447468
+    },
+    {
+      "name": "Flap · Inboard.R",
+      "original": 568,
+      "triangles": 170,
+      "error": 0.0125476885586977
+    },
+    {
+      "name": "Flap · Outboard.L",
+      "original": 568,
+      "triangles": 170,
+      "error": 0.012200655415654182
+    },
+    {
+      "name": "Flap · Outboard.R",
+      "original": 568,
+      "triangles": 170,
+      "error": 0.012060126289725304
+    },
+    {
+      "name": "Rudder",
+      "original": 1740,
+      "triangles": 474,
+      "error": 0.004677148070186377
+    },
+    {
+      "name": "Aft bridge",
+      "original": 524,
+      "triangles": 524,
+      "error": 0
+    },
+    {
+      "name": "Aft bridge · Shadow",
+      "original": 16,
+      "triangles": 16,
+      "error": 0
+    },
+    {
+      "name": "Outlet · Bead.L",
+      "original": 1728,
+      "triangles": 1178,
+      "error": 0.013367709703743458
+    },
+    {
+      "name": "Outlet · Bead.R",
+      "original": 1728,
+      "triangles": 1144,
+      "error": 0.013367710635066032
+    },
+    {
+      "name": "Outlet · Liner.L",
+      "original": 4198,
+      "triangles": 2471,
+      "error": 0.1154165118932724
+    },
+    {
+      "name": "Outlet · Liner.R",
+      "original": 4198,
+      "triangles": 2471,
+      "error": 0.11541643738746643
+    },
+    {
+      "name": "Outlet · Plates.L",
+      "original": 2592,
+      "triangles": 700,
+      "error": 0.008155480958521366
+    },
+    {
+      "name": "Outlet · Plates.R",
+      "original": 2592,
+      "triangles": 700,
+      "error": 0.008155479095876217
+    },
+    {
+      "name": "Outlet · Ribs.L",
+      "original": 720,
+      "triangles": 240,
+      "error": 0.009204916656017303
+    },
+    {
+      "name": "Outlet · Ribs.R",
+      "original": 720,
+      "triangles": 240,
+      "error": 0.009204917587339878
+    },
+    {
+      "name": "Outlet · Sleeve.L",
+      "original": 1152,
+      "triangles": 310,
+      "error": 0.006648107431828976
+    },
+    {
+      "name": "Outlet · Sleeve.R",
+      "original": 1152,
+      "triangles": 310,
+      "error": 0.006648099049925804
+    },
+    {
+      "name": "Shroud 1.L",
+      "original": 896,
+      "triangles": 242,
+      "error": 0.003297664923593402
+    },
+    {
+      "name": "Shroud 1.R",
+      "original": 896,
+      "triangles": 241,
+      "error": 0.003498396137729287
+    },
+    {
+      "name": "Shroud 2.L",
+      "original": 896,
+      "triangles": 242,
+      "error": 0.005069175735116005
+    },
+    {
+      "name": "Shroud 2.R",
+      "original": 896,
+      "triangles": 242,
+      "error": 0.004879184067249298
+    },
+    {
+      "name": "Shroud 3.L",
+      "original": 896,
+      "triangles": 242,
+      "error": 0.002707637380808592
+    },
+    {
+      "name": "Shroud 3.R",
+      "original": 896,
+      "triangles": 241,
+      "error": 0.0027598838787525892
+    },
+    {
+      "name": "Shroud · Band.L",
+      "original": 128,
+      "triangles": 35,
+      "error": 0.005359427537769079
+    },
+    {
+      "name": "Shroud · Band.R",
+      "original": 128,
+      "triangles": 35,
+      "error": 0.004953428171575069
+    },
+    {
+      "name": "Shroud · Cheek.L",
+      "original": 24,
+      "triangles": 16,
+      "error": 0.0585310161113739
+    },
+    {
+      "name": "Shroud · Cheek.R",
+      "original": 24,
+      "triangles": 16,
+      "error": 0.05853018909692764
+    },
+    {
+      "name": "Shroud · Return.L",
+      "original": 256,
+      "triangles": 68,
+      "error": 0.009488198906183243
+    },
+    {
+      "name": "Shroud · Return.R",
+      "original": 256,
+      "triangles": 69,
+      "error": 0.008561224676668644
+    },
+    {
+      "name": "Tail cap points.L",
+      "original": 240,
+      "triangles": 240,
+      "error": 0
+    },
+    {
+      "name": "Tail cap points.R",
+      "original": 240,
+      "triangles": 240,
+      "error": 0
+    },
+    {
+      "name": "Tail lens",
+      "original": 224,
+      "triangles": 64,
+      "error": 0.06808753311634064
+    },
+    {
+      "name": "Tip lens.L",
+      "original": 360,
+      "triangles": 104,
+      "error": 0.028700996190309525
+    },
+    {
+      "name": "Tip lens.R",
+      "original": 360,
+      "triangles": 104,
+      "error": 0.028700917959213257
+    },
+    {
+      "name": "Aftbody",
+      "original": 9680,
+      "triangles": 2602,
+      "error": 0.0026373439468443394
+    },
+    {
+      "name": "Centre",
+      "original": 12220,
+      "triangles": 3284,
+      "error": 0.0018910447834059596
+    },
+    {
+      "name": "Dorsal spine",
+      "original": 3718,
+      "triangles": 1124,
+      "error": 0.0010228338651359081
+    },
+    {
+      "name": "Forebody",
+      "original": 11164,
+      "triangles": 7636,
+      "error": 0.0014430040027946234
+    },
+    {
+      "name": "Lower fin · Folded",
+      "original": 24,
+      "triangles": 24,
+      "error": 0
+    },
+    {
+      "name": "Lower fin · Root",
+      "original": 92,
+      "triangles": 92,
+      "error": 0
+    },
+    {
+      "name": "Stabilator · Collar.L",
+      "original": 960,
+      "triangles": 638,
+      "error": 0.012796620838344097
+    },
+    {
+      "name": "Stabilator · Collar.R",
+      "original": 960,
+      "triangles": 638,
+      "error": 0.012796630151569843
+    },
+    {
+      "name": "Stabilator · Edge.L",
+      "original": 60,
+      "triangles": 16,
+      "error": 0.004905535373836756
+    },
+    {
+      "name": "Stabilator · Edge.R",
+      "original": 60,
+      "triangles": 16,
+      "error": 0.0049056862480938435
+    },
+    {
+      "name": "Stabilator · Root.L",
+      "original": 380,
+      "triangles": 110,
+      "error": 0.022103305906057358
+    },
+    {
+      "name": "Stabilator · Root.R",
+      "original": 380,
+      "triangles": 110,
+      "error": 0.022107042372226715
+    },
+    {
+      "name": "Stabilator.L",
+      "original": 2696,
+      "triangles": 736,
+      "error": 0.002667265245690942
+    },
+    {
+      "name": "Stabilator.R",
+      "original": 2696,
+      "triangles": 736,
+      "error": 0.002713726833462715
+    },
+    {
+      "name": "Cross brace.L",
+      "original": 856,
+      "triangles": 856,
+      "error": 0
+    },
+    {
+      "name": "Cross brace.R",
+      "original": 856,
+      "triangles": 856,
+      "error": 0
+    },
+    {
+      "name": "Door stays.L",
+      "original": 124,
+      "triangles": 124,
+      "error": 0
+    },
+    {
+      "name": "Door stays.R",
+      "original": 124,
+      "triangles": 124,
+      "error": 0
+    },
+    {
+      "name": "Fore door.L",
+      "original": 1780,
+      "triangles": 1104,
+      "error": 0.08494777977466583
+    },
+    {
+      "name": "Fore door.R",
+      "original": 1780,
+      "triangles": 1058,
+      "error": 0.018170641735196114
+    },
+    {
+      "name": "Front brace",
+      "original": 772,
+      "triangles": 772,
+      "error": 0
+    },
+    {
+      "name": "Front leg",
+      "original": 3940,
+      "triangles": 1458,
+      "error": 0.0033806469291448593
+    },
+    {
+      "name": "Front leg · Lines",
+      "original": 600,
+      "triangles": 360,
+      "error": 0.005199050530791283
+    },
+    {
+      "name": "Front link pins",
+      "original": 1476,
+      "triangles": 354,
+      "error": 0.019348740577697754
+    },
+    {
+      "name": "Front torque link",
+      "original": 496,
+      "triangles": 298,
+      "error": 0.003930544015020132
+    },
+    {
+      "name": "Inner door.L",
+      "original": 1616,
+      "triangles": 1616,
+      "error": 0
+    },
+    {
+      "name": "Inner door.R",
+      "original": 1616,
+      "triangles": 1616,
+      "error": 0
+    },
+    {
+      "name": "Main door · Lip.L",
+      "original": 800,
+      "triangles": 394,
+      "error": 0.02718147076666355
+    },
+    {
+      "name": "Main door · Lip.R",
+      "original": 800,
+      "triangles": 394,
+      "error": 0.027179721742868423
+    },
+    {
+      "name": "Main door.L",
+      "original": 1152,
+      "triangles": 426,
+      "error": 0.011102233082056046
+    },
+    {
+      "name": "Main door.R",
+      "original": 1152,
+      "triangles": 426,
+      "error": 0.011503651738166809
+    },
+    {
+      "name": "Main flex.L",
+      "original": 1104,
+      "triangles": 408,
+      "error": 0.004247873090207577
+    },
+    {
+      "name": "Main flex.R",
+      "original": 1104,
+      "triangles": 408,
+      "error": 0.004249194636940956
+    },
+    {
+      "name": "Main leg.L",
+      "original": 5848,
+      "triangles": 2164,
+      "error": 0.003234285395592451
+    },
+    {
+      "name": "Main leg.R",
+      "original": 5848,
+      "triangles": 2164,
+      "error": 0.0032665717881172895
+    },
+    {
+      "name": "Nose bay",
+      "original": 708,
+      "triangles": 170,
+      "error": 0.008777675218880177
+    },
+    {
+      "name": "Nose bay lines",
+      "original": 312,
+      "triangles": 288,
+      "error": 0.013888250105082989
+    },
+    {
+      "name": "Rim.Main.L",
+      "original": 6476,
+      "triangles": 1554,
+      "error": 0.027769634500145912
+    },
+    {
+      "name": "Rim.Main.R",
+      "original": 6476,
+      "triangles": 1554,
+      "error": 0.02776963636279106
+    },
+    {
+      "name": "Rim.Nose",
+      "original": 6476,
+      "triangles": 1553,
+      "error": 0.030469750985503197
+    },
+    {
+      "name": "Scissors.L",
+      "original": 2468,
+      "triangles": 912,
+      "error": 0.009862357750535011
+    },
+    {
+      "name": "Scissors.R",
+      "original": 2468,
+      "triangles": 912,
+      "error": 0.009862344712018967
+    },
+    {
+      "name": "Tyre.Main.L",
+      "original": 6304,
+      "triangles": 2899,
+      "error": 0.006324805319309235
+    },
+    {
+      "name": "Tyre.Main.R",
+      "original": 6304,
+      "triangles": 2899,
+      "error": 0.00608840910717845
+    },
+    {
+      "name": "Tyre.Nose",
+      "original": 6304,
+      "triangles": 2900,
+      "error": 0.0059434110298752785
+    },
+    {
+      "name": "Well crossmembers.L",
+      "original": 496,
+      "triangles": 316,
+      "error": 0.00621902896091342
+    },
+    {
+      "name": "Well crossmembers.R",
+      "original": 496,
+      "triangles": 316,
+      "error": 0.006219071336090565
+    },
+    {
+      "name": "Fence 01.L",
+      "original": 118,
+      "triangles": 34,
+      "error": 0.01585441827774048
+    },
+    {
+      "name": "Fence 02.L",
+      "original": 118,
+      "triangles": 46,
+      "error": 0.019772447645664215
+    },
+    {
+      "name": "Mainplane.L",
+      "original": 7184,
+      "triangles": 2148,
+      "error": 0.0016554362373426557
+    },
+    {
+      "name": "Root fillet.L",
+      "original": 2000,
+      "triangles": 720,
+      "error": 0.0015524812042713165
+    },
+    {
+      "name": "Tip · Aft.L",
+      "original": 216,
+      "triangles": 64,
+      "error": 0.03123852051794529
+    },
+    {
+      "name": "Wing well.L",
+      "original": 468,
+      "triangles": 162,
+      "error": 0.03566369786858559
+    },
+    {
+      "name": "Nose · Couplings",
+      "original": 204,
+      "triangles": 204,
+      "error": 0
+    },
+    {
+      "name": "Nose · Filament",
+      "original": 196,
+      "triangles": 196,
+      "error": 0
+    },
+    {
+      "name": "Nose · Graphite",
+      "original": 5916,
+      "triangles": 1892,
+      "error": 0.0032387389801442623
+    },
+    {
+      "name": "Nose · Joint",
+      "original": 192,
+      "triangles": 56,
+      "error": 0.003365117823705077
+    },
+    {
+      "name": "Fence 01.R",
+      "original": 118,
+      "triangles": 34,
+      "error": 0.015854422003030777
+    },
+    {
+      "name": "Fence 02.R",
+      "original": 118,
+      "triangles": 46,
+      "error": 0.019772455096244812
+    },
+    {
+      "name": "Mainplane.R",
+      "original": 7184,
+      "triangles": 2148,
+      "error": 0.0016869466053321958
+    },
+    {
+      "name": "Root fillet.R",
+      "original": 2000,
+      "triangles": 720,
+      "error": 0.0015525821363553405
+    },
+    {
+      "name": "Tip · Aft.R",
+      "original": 216,
+      "triangles": 64,
+      "error": 0.023863691836595535
+    },
+    {
+      "name": "Wing well.R",
+      "original": 468,
+      "triangles": 162,
+      "error": 0.031000006943941116
+    },
+    {
+      "name": "Cockpit · Outer details.L",
+      "original": 652,
+      "triangles": 254,
+      "error": 0.009370183572173119
+    },
+    {
+      "name": "Cockpit · Outer details.R",
+      "original": 652,
+      "triangles": 254,
+      "error": 0.00814763642847538
+    },
+    {
+      "name": "Flank blister.L",
+      "original": 600,
+      "triangles": 174,
+      "error": 0.004766262136399746
+    },
+    {
+      "name": "Flank blister.R",
+      "original": 600,
+      "triangles": 173,
+      "error": 0.004781836178153753
+    },
+    {
+      "name": "Nose top fittings.L",
+      "original": 288,
+      "triangles": 84,
+      "error": 0.019487624987959862
+    },
+    {
+      "name": "Nose top fittings.R",
+      "original": 288,
+      "triangles": 84,
+      "error": 0.019487623125314713
+    },
+    {
+      "name": "Tail cover.L",
+      "original": 768,
+      "triangles": 309,
+      "error": 0.002052720170468092
+    },
+    {
+      "name": "Tail cover.R",
+      "original": 768,
+      "triangles": 222,
+      "error": 0.0025226480793207884
+    },
+    {
+      "name": "Tail foot.L",
+      "original": 140,
+      "triangles": 112,
+      "error": 0.03429064154624939
+    },
+    {
+      "name": "Tail foot.R",
+      "original": 140,
+      "triangles": 112,
+      "error": 0.0342906229197979
+    },
+    {
+      "name": "Tip edge.L",
+      "original": 60,
+      "triangles": 16,
+      "error": 0.008920625783503056
+    },
+    {
+      "name": "Tip edge.R",
+      "original": 60,
+      "triangles": 16,
+      "error": 0.0069150542840361595
+    },
+    {
+      "name": "Wing fairings.L",
+      "original": 620,
+      "triangles": 180,
+      "error": 0.003163904882967472
+    },
+    {
+      "name": "Wing fairings.R",
+      "original": 620,
+      "triangles": 180,
+      "error": 0.0030927141197025776
+    },
+    {
+      "name": "Fin",
+      "original": 6664,
+      "triangles": 1818,
+      "error": 0.0017989054322242737
+    },
+    {
+      "name": "Fin · Cap",
+      "original": 460,
+      "triangles": 200,
+      "error": 0.0016839280724525452
+    },
+    {
+      "name": "Fin · Lower fairing",
+      "original": 3102,
+      "triangles": 900,
+      "error": 0.002359850099310279
+    },
+    {
+      "name": "Fin · Root",
+      "original": 516,
+      "triangles": 140,
+      "error": 0.007807619869709015
+    },
+    {
+      "name": "Rudder · Hinges",
+      "original": 564,
+      "triangles": 286,
+      "error": 0.02415870688855648
+    }
+  ]
+}

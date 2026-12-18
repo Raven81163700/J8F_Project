@@ -1,0 +1,272 @@
+{
+  "tag": "obj",
+  "mesh_count": 194,
+  "vertices": 146754,
+  "polygons": 279308,
+  "triangles": 279308,
+  "uv_mesh_count": 194,
+  "uv_min": 0.0023189999628812075,
+  "uv_max": 0.9976810216903687,
+  "bounding_box_m": [
+    21.520000457763672,
+    9.340000155754126,
+    5.410000006933969
+  ],
+  "low": [
+    -10.760000228881836,
+    -4.669999931864121,
+    -1.5553172031829244e-07
+  ],
+  "high": [
+    10.760000228881836,
+    4.670000223890005,
+    5.409999851402249
+  ],
+  "invalid": [],
+  "empty": [],
+  "degenerate": [],
+  "tiny_faces": [],
+  "materials": {
+    "J8F_Hotmetal": [
+      [
+        "J8F_Hotmetal_BaseColor.png",
+        [
+          2048,
+          2048
+        ],
+        false
+      ],
+      [
+        "J8F_Hotmetal_Metallic.png",
+        [
+          2048,
+          2048
+        ],
+        false
+      ],
+      [
+        "J8F_Hotmetal_Roughness.png",
+        [
+          2048,
+          2048
+        ],
+        false
+      ]
+    ],
+    "J8F_Body": [
+      [
+        "J8F_Body_BaseColor.png",
+        [
+          4096,
+          4096
+        ],
+        false
+      ],
+      [
+        "J8F_Body_Metallic.png",
+        [
+          4096,
+          4096
+        ],
+        false
+      ],
+      [
+        "J8F_Body_Roughness.png",
+        [
+          4096,
+          4096
+        ],
+        false
+      ]
+    ],
+    "J8F_Flight": [
+      [
+        "J8F_Flight_BaseColor.png",
+        [
+          4096,
+          4096
+        ],
+        false
+      ],
+      [
+        "J8F_Flight_Metallic.png",
+        [
+          4096,
+          4096
+        ],
+        false
+      ],
+      [
+        "J8F_Flight_Roughness.png",
+        [
+          4096,
+          4096
+        ],
+        false
+      ]
+    ],
+    "J8F_Trim": [
+      [
+        "J8F_Trim_BaseColor.png",
+        [
+          2048,
+          2048
+        ],
+        false
+      ],
+      [
+        "J8F_Trim_Metallic.png",
+        [
+          2048,
+          2048
+        ],
+        false
+      ],
+      [
+        "J8F_Trim_Roughness.png",
+        [
+          2048,
+          2048
+        ],
+        false
+      ]
+    ],
+    "J8F_Cabin": [
+      [
+        "J8F_Cabin_BaseColor.png",
+        [
+          2048,
+          2048
+        ],
+        false
+      ],
+      [
+        "J8F_Cabin_Metallic.png",
+        [
+          2048,
+          2048
+        ],
+        false
+      ],
+      [
+        "J8F_Cabin_Roughness.png",
+        [
+          2048,
+          2048
+        ],
+        false
+      ]
+    ],
+    "J8F_Glass": [
+      [
+        "J8F_Glass_BaseColor.png",
+        [
+          512,
+          512
+        ],
+        false
+      ],
+      [
+        "J8F_Glass_Metallic.png",
+        [
+          512,
+          512
+        ],
+        false
+      ],
+      [
+        "J8F_Glass_Roughness.png",
+        [
+          512,
+          512
+        ],
+        false
+      ]
+    ],
+    "J8F_Gear": [
+      [
+        "J8F_Gear_BaseColor.png",
+        [
+          2048,
+          2048
+        ],
+        false
+      ],
+      [
+        "J8F_Gear_Metallic.png",
+        [
+          2048,
+          2048
+        ],
+        false
+      ],
+      [
+        "J8F_Gear_Roughness.png",
+        [
+          2048,
+          2048
+        ],
+        false
+      ]
+    ],
+    "J8F_Fairing": [
+      [
+        "J8F_Fairing_BaseColor.png",
+        [
+          4096,
+          4096
+        ],
+        false
+      ],
+      [
+        "J8F_Fairing_Metallic.png",
+        [
+          4096,
+          4096
+        ],
+        false
+      ],
+      [
+        "J8F_Fairing_Roughness.png",
+        [
+          4096,
+          4096
+        ],
+        false
+      ]
+    ],
+    "J8F_Tail": [
+      [
+        "J8F_Tail_BaseColor.png",
+        [
+          4096,
+          4096
+        ],
+        false
+      ],
+      [
+        "J8F_Tail_Metallic.png",
+        [
+          4096,
+          4096
+        ],
+        false
+      ],
+      [
+        "J8F_Tail_Roughness.png",
+        [
+          4096,
+          4096
+        ],
+        false
+      ]
+    ]
+  },
+  "images": 27,
+  "ground_m": {
+    "Main.L": 1.3951407724558559e-07,
+    "Main.R": -1.5553172031829244e-07,
+    "Nose": -4.239962076218339e-09
+  },
+  "image_issues": []
+}

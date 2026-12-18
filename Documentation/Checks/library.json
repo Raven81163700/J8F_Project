@@ -1,0 +1,110 @@
+{
+  "Trim": {
+    "images": [
+      "J8F_Trim_BaseColor.png",
+      "J8F_Trim_ORM.png",
+      "J8F_Trim_Normal.png"
+    ],
+    "size": 2048,
+    "preview": [
+      256,
+      256
+    ]
+  },
+  "Tail": {
+    "images": [
+      "J8F_Tail_BaseColor.png",
+      "J8F_Tail_ORM.png",
+      "J8F_Tail_Normal.png"
+    ],
+    "size": 4096,
+    "preview": [
+      256,
+      256
+    ]
+  },
+  "Hotmetal": {
+    "images": [
+      "J8F_Hotmetal_BaseColor.png",
+      "J8F_Hotmetal_ORM.png",
+      "J8F_Hotmetal_Normal.png"
+    ],
+    "size": 2048,
+    "preview": [
+      256,
+      256
+    ]
+  },
+  "Glass": {
+    "images": [
+      "J8F_Glass_BaseColor.png",
+      "J8F_Glass_ORM.png",
+      "J8F_Glass_Normal.png"
+    ],
+    "size": 512,
+    "preview": [
+      256,
+      256
+    ]
+  },
+  "Gear": {
+    "images": [
+      "J8F_Gear_BaseColor.png",
+      "J8F_Gear_ORM.png",
+      "J8F_Gear_Normal.png"
+    ],
+    "size": 2048,
+    "preview": [
+      256,
+      256
+    ]
+  },
+  "Flight": {
+    "images": [
+      "J8F_Flight_BaseColor.png",
+      "J8F_Flight_ORM.png",
+      "J8F_Flight_Normal.png"
+    ],
+    "size": 4096,
+    "preview": [
+      256,
+      256
+    ]
+  },
+  "Fairing": {
+    "images": [
+      "J8F_Fairing_BaseColor.png",
+      "J8F_Fairing_ORM.png",
+      "J8F_Fairing_Normal.png"
+    ],
+    "size": 4096,
+    "preview": [
+      256,
+      256
+    ]
+  },
+  "Cabin": {
+    "images": [
+      "J8F_Cabin_BaseColor.png",
+      "J8F_Cabin_ORM.png",
+      "J8F_Cabin_Normal.png"
+    ],
+    "size": 2048,
+    "preview": [
+      256,
+      256
+    ]
+  },
+  "Body": {
+    "images": [
+      "J8F_Body_BaseColor.png",
+      "J8F_Body_ORM.png",
+      "J8F_Body_Normal.png"
+    ],
+    "size": 4096,
+    "preview": [
+      256,
+      256
+    ]
+  }
+}
