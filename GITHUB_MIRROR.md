@@ -28,3 +28,4 @@ git clone https://github.com/Raven81163700/J8F_Project.git
 
 这些渲染图可在本地打开 `Modeling/J8F.blend` 后按 `Documentation/Rebuild.md` 重新生成。
 原始完整渲染目录仍保存在项目本地工作目录，不在本仓库中。
+因此运行 `Documentation/verify_checksums.py` 时，未提交的渲染文件会显示为缺失，这是预期结果。
