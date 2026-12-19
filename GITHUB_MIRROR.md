@@ -11,7 +11,9 @@ git lfs install
 git clone https://github.com/Raven81163700/J8F_Project.git
 ```
 
-- `Modeling/J8F.blend`
+- [Modeling/J8F_HD.blend](Modeling/J8F_HD.blend)（高清可动版，贴图已内嵌，含 Flight V6 兼容场景）
+- `Modeling/J8F.blend`（原静态版）
+- `Flight/J8F_Flight_V6.blend`（固定飞行构型）
 - `Materials/J8F_Materials.blend`
 - `Exports/*.glb`
 - `Exports/*.fbx`
